@@ -1,0 +1,526 @@
+﻿.controls-row {
+  display: grid;
+  grid-template-columns: 1fr 1.55fr 1fr;
+  gap: 10px;
+}
+
+.controls-row-2 {
+  grid-template-columns: 1.65fr 1fr;
+}
+
+.control-summon {
+  min-height: 82px;
+  font-size: 1.35rem;
+  font-weight: 800;
+}
+
+.control-side {
+  min-height: 82px;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.control-wide {
+  min-height: 60px;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.control-ready {
+  min-height: 60px;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.bottom-controls-wrap {
+  pointer-events: auto;
+  width: min(640px, calc(var(--safe-width) - 10px));
+  margin: 0 auto;
+  padding: 10px !important;
+  border-radius: 16px;
+  border: 1px solid rgba(226, 237, 255, 0.44);
+  background:
+    linear-gradient(180deg, rgba(57, 94, 146, 0.6), rgba(35, 62, 106, 0.7)),
+    var(--ui-panel-texture);
+  background-repeat: repeat;
+  backdrop-filter: blur(10px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    0 14px 28px rgba(0, 0, 0, 0.46);
+}
+
+.controls-anchor {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr;
+  justify-items: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.controls-middle {
+  width: 100%;
+  min-height: 84px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.72fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 8px;
+  position: relative;
+  z-index: 2;
+}
+
+.controls-lower {
+  width: 100%;
+  min-height: 74px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.72fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 8px;
+  position: relative;
+  z-index: 5;
+}
+
+#hud-bottombar .btn,
+#hud-topbar button,
+.popup-panel button {
+  pointer-events: auto;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.88);
+  border-radius: 10px;
+}
+
+#btn-draw,
+#btn-sell,
+#btn-upgrade,
+#btn-shop,
+#btn-ready,
+#btn-settings {
+  color: #f2f7ff !important;
+  border: 1px solid rgba(232, 242, 255, 0.56) !important;
+  background: linear-gradient(180deg, rgba(95, 132, 186, 0.9), rgba(54, 83, 132, 0.95)) !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.12),
+    0 8px 15px rgba(0, 0, 0, 0.34);
+  border-radius: 10px !important;
+  transition: transform 110ms ease, filter 110ms ease, box-shadow 110ms ease;
+  min-width: 0;
+  width: 100%;
+  max-width: 100%;
+}
+
+#btn-draw {
+  background: linear-gradient(180deg, rgba(246, 191, 68, 0.96), rgba(203, 142, 33, 0.98)) !important;
+  border-color: rgba(255, 227, 154, 0.7) !important;
+  color: #fffef7 !important;
+  font-family: "Black Han Sans", system-ui, sans-serif;
+  font-size: clamp(1.02rem, 2.8vw, 1.3rem);
+  letter-spacing: 0.01em;
+  font-weight: 700;
+  line-height: 1;
+  min-height: 80px;
+  justify-self: stretch;
+  grid-column: 2;
+  z-index: 2;
+  -webkit-text-stroke: 0.7px rgba(0, 0, 0, 0.92);
+  text-shadow:
+    0 1px 0 rgba(0, 0, 0, 0.9),
+    0 2px 4px rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+#btn-draw .summon-main-text {
+  line-height: 1;
+  font-size: 1em;
+}
+
+#btn-draw .summon-cost-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 9px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 240, 203, 0.7);
+  background: rgba(0, 0, 0, 0.22);
+  font-size: clamp(0.9rem, 2.1vw, 1rem);
+  line-height: 1;
+}
+
+#btn-draw .summon-cost-pill img {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+  filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.45));
+}
+
+#btn-sell,
+#btn-ready,
+#btn-upgrade,
+#btn-shop,
+#btn-settings {
+  font-size: clamp(1.2rem, 3.2vw, 1.55rem);
+}
+
+#btn-sell {
+  background: linear-gradient(180deg, rgba(101, 173, 244, 0.96), rgba(53, 117, 196, 0.98)) !important;
+  border-color: rgba(206, 232, 255, 0.62) !important;
+  min-height: 74px;
+  grid-column: 3;
+  justify-self: end;
+  z-index: 3;
+}
+
+#btn-upgrade {
+  background: linear-gradient(180deg, rgba(145, 153, 178, 0.95), rgba(90, 101, 130, 0.96)) !important;
+  border-color: rgba(224, 233, 248, 0.52) !important;
+}
+
+#btn-ready {
+  background: linear-gradient(180deg, rgba(118, 231, 147, 0.96), rgba(62, 164, 94, 0.98)) !important;
+  border-color: rgba(205, 255, 216, 0.62) !important;
+  min-height: 74px;
+  grid-column: 1;
+  justify-self: start;
+  z-index: 3;
+}
+
+#btn-upgrade {
+  min-height: 68px;
+  grid-column: 1;
+  justify-self: start;
+}
+
+#btn-shop {
+  background: linear-gradient(180deg, rgba(183, 140, 236, 0.96), rgba(114, 84, 176, 0.98)) !important;
+  border-color: rgba(227, 204, 255, 0.62) !important;
+  min-height: 68px;
+  grid-column: 2;
+  justify-self: stretch;
+  z-index: 6;
+  position: relative;
+  pointer-events: auto;
+}
+
+#btn-settings {
+  background: linear-gradient(180deg, rgba(140, 160, 187, 0.95), rgba(83, 103, 132, 0.97)) !important;
+  border-color: rgba(219, 233, 255, 0.56) !important;
+  min-height: 68px;
+  grid-column: 3;
+  justify-self: end;
+}
+
+#btn-draw:hover,
+#btn-sell:hover,
+#btn-upgrade:hover,
+#btn-shop:hover,
+#btn-ready:hover,
+#btn-settings:hover {
+  filter: brightness(1.07);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.18),
+    0 10px 18px rgba(0, 0, 0, 0.38);
+}
+
+#btn-draw:active,
+#btn-sell:active,
+#btn-upgrade:active,
+#btn-shop:active,
+#btn-ready:active,
+#btn-settings:active {
+  transform: translateY(1px) scale(0.985);
+}
+
+#btn-draw:disabled,
+#btn-sell:disabled,
+#btn-upgrade:disabled,
+#btn-shop:disabled,
+#btn-ready:disabled,
+#btn-settings:disabled {
+  filter: grayscale(0.65) brightness(0.75);
+  opacity: 0.85;
+}
+
+.settings-popup {
+  position: absolute;
+  right: 0;
+  bottom: calc(84px + 16px);
+  width: min(calc(230px * var(--ui-final-scale)), calc(var(--safe-width) * 0.42));
+  background: linear-gradient(180deg, rgba(53, 88, 136, 0.86), rgba(32, 58, 95, 0.9));
+  border: 1px solid rgba(219, 234, 255, 0.48);
+  border-radius: 12px;
+  padding: 8px;
+  box-shadow: 0 14px 24px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(8px);
+  z-index: 70;
+  pointer-events: auto;
+}
+
+.settings-popup-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.settings-popup-title {
+  font-family: "Black Ops One", system-ui, sans-serif;
+  font-size: 0.95rem;
+  letter-spacing: 0.06em;
+  color: #dcecff;
+  text-shadow: 0 1px 1px #000;
+}
+
+.settings-popup-body {
+  display: grid;
+  gap: 8px;
+}
+
+.settings-item {
+  border: 0;
+  border-radius: 10px;
+  min-height: 40px;
+  font-family: "Black Han Sans", "Black Ops One", system-ui, sans-serif;
+  font-size: 0.98rem;
+  letter-spacing: 0.02em;
+  color: #f4fbff;
+  background: linear-gradient(180deg, #7da5de, #4c74ae);
+  text-shadow:
+    -1px -1px 0 #000,
+    1px -1px 0 #000,
+    -1px 1px 0 #000,
+    1px 1px 0 #000;
+}
+
+.settings-item:hover {
+  filter: brightness(1.07);
+}
+
+/* Right action panel layout */
+.bottom-controls-wrap {
+  width: auto;
+  height: auto;
+  margin: 0;
+  padding: 0 !important;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.controls-anchor {
+  gap: 10px;
+}
+
+.controls-middle {
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+.controls-lower {
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+#btn-ready,
+#btn-draw,
+#btn-sell,
+#btn-upgrade,
+#btn-shop,
+#btn-settings {
+  grid-column: auto;
+  justify-self: stretch;
+}
+
+#btn-ready,
+#btn-sell {
+  min-height: 96px;
+}
+
+#btn-draw {
+  min-height: 108px;
+}
+
+#btn-upgrade,
+#btn-shop,
+#btn-settings {
+  min-height: 84px;
+}
+
+.settings-popup {
+  right: 0;
+  bottom: auto;
+  top: calc(100% + 10px);
+  width: min(calc(220px * var(--ui-final-scale)), calc(var(--safe-width) * 0.3));
+}
+
+#hud-bottombar .bottom-controls-wrap {
+  display: block;
+  gap: 0;
+}
+
+#hud-bottombar .controls-anchor {
+  height: auto;
+  align-content: flex-start;
+  justify-items: end;
+}
+
+/* Action Panel V3: mobile game style hierarchy */
+#hud-bottombar .controls-anchor.action-stack {
+  display: grid;
+  grid-template-columns: 1fr;
+  justify-items: center;
+  gap: 10px;
+  height: auto;
+  align-content: flex-start;
+  padding: 8px 7px;
+  border-radius: 18px;
+  border: 1px solid rgba(201, 222, 255, 0.28);
+  background:
+    linear-gradient(180deg, rgba(18, 31, 54, 0.82), rgba(12, 23, 42, 0.86));
+  backdrop-filter: blur(6px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.06),
+    0 10px 20px rgba(0, 0, 0, 0.32);
+}
+
+#hud-bottombar #btn-ready,
+#hud-bottombar #btn-draw,
+#hud-bottombar #btn-upgrade,
+#hud-bottombar #btn-sell,
+#hud-bottombar #btn-shop,
+#hud-bottombar #btn-settings {
+  --action-btn-size: 88px;
+  width: var(--action-btn-size);
+  height: var(--action-btn-size);
+  min-height: var(--action-btn-size);
+  font-size: clamp(0.9rem, 1.25vw, 1.04rem);
+  border-radius: calc(16px * var(--ui-scale)) !important;
+  border-width: 1px !important;
+  font-family: "KeriskeduLine", "Black Han Sans", "Black Ops One", system-ui, sans-serif;
+  letter-spacing: 0.005em;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    0 10px 18px rgba(0, 0, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  padding: 4px !important;
+  backdrop-filter: blur(8px);
+}
+
+#hud-bottombar #btn-ready {
+  background:
+    radial-gradient(130% 85% at 0% 0%, rgba(255, 209, 202, 0.24), transparent 58%),
+    linear-gradient(180deg, #ff695c, #cf3e36) !important;
+  border-color: rgba(255, 211, 206, 0.64) !important;
+}
+
+#hud-bottombar #btn-draw {
+  background:
+    radial-gradient(130% 85% at 0% 0%, rgba(255, 240, 194, 0.24), transparent 58%),
+    linear-gradient(180deg, #ffbf4d, #e08f27) !important;
+  border-color: rgba(255, 231, 164, 0.74) !important;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 4px !important;
+}
+
+#hud-bottombar #btn-upgrade {
+  background:
+    radial-gradient(130% 85% at 0% 0%, rgba(198, 231, 255, 0.2), transparent 58%),
+    linear-gradient(180deg, #4ea8ff, #2d6fbf) !important;
+  border-color: rgba(196, 228, 255, 0.62) !important;
+}
+
+#hud-bottombar #btn-sell {
+  background:
+    radial-gradient(130% 85% at 0% 0%, rgba(226, 234, 242, 0.18), transparent 58%),
+    linear-gradient(180deg, #8da2b3, #667582) !important;
+  border-color: rgba(215, 228, 237, 0.58) !important;
+}
+
+#hud-bottombar #btn-shop {
+  background:
+    radial-gradient(130% 85% at 0% 0%, rgba(239, 214, 255, 0.2), transparent 58%),
+    linear-gradient(180deg, #bb74ed, #8b4bc7) !important;
+  border-color: rgba(235, 208, 255, 0.62) !important;
+}
+
+#hud-bottombar .action-utility {
+  position: relative;
+}
+
+#hud-bottombar #btn-settings {
+  background:
+    radial-gradient(130% 85% at 0% 0%, rgba(200, 216, 238, 0.14), transparent 58%),
+    linear-gradient(180deg, #627692, #44546b) !important;
+  border-color: rgba(197, 214, 237, 0.46) !important;
+}
+
+#hud-bottombar .action-btn-icon {
+  width: calc(var(--action-btn-size) * 0.72);
+  height: calc(var(--action-btn-size) * 0.72);
+  object-fit: contain;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.5));
+}
+
+#hud-bottombar .action-btn-label {
+  line-height: 1;
+  font-size: calc(0.84em * var(--ui-scale));
+  font-family: "KeriskeduLine", "Black Han Sans", "Black Ops One", system-ui, sans-serif;
+  font-weight: 700;
+}
+
+#hud-bottombar .action-btn-sub {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  line-height: 1;
+  font-size: calc(0.62em * var(--ui-scale));
+  font-family: "KeriskeduLine", "Black Han Sans", "Black Ops One", system-ui, sans-serif;
+  opacity: 0.92;
+  white-space: nowrap;
+}
+
+#hud-bottombar #btn-draw .action-btn-row {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  white-space: nowrap;
+}
+
+#hud-bottombar #btn-draw .action-btn-icon {
+  width: calc(var(--action-btn-size) * 0.58);
+  height: calc(var(--action-btn-size) * 0.58);
+}
+
+#hud-bottombar .action-btn-sub img {
+  width: 0.95em;
+  height: 0.95em;
+  object-fit: contain;
+}
+
+#hud-bottombar .action-utility .settings-popup {
+  right: calc(100% + 8px);
+  top: auto;
+  bottom: 0;
+  width: min(calc(240px * var(--ui-final-scale)), calc(var(--safe-width) * 0.32));
+  z-index: 120;
+}
+
+
+
+

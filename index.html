@@ -1,0 +1,390 @@
+﻿<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1920, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>RNG Mage Defense</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="styles/base.css" />
+  <link rel="stylesheet" href="styles/hud.css" />
+  <link rel="stylesheet" href="styles/controls.css" />
+  <link rel="stylesheet" href="styles/deck.css" />
+  <link rel="stylesheet" href="styles/popup.css" />
+  <link rel="stylesheet" href="styles/responsive.css" />
+</head>
+<body>
+  <div id="app-root">
+    <div id="game-container"></div>
+    <div id="safe-boundary" aria-hidden="true"></div>
+
+    <div id="boot-loading" class="boot-loading">
+      <div class="boot-panel">
+        <div class="boot-title">NOW LOADING</div>
+        <div id="boot-status" class="boot-status">초기화 중...</div>
+        <div class="boot-progress">
+          <div id="boot-progress-fill" class="boot-progress-fill"></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="hud-topbar" class="container-fluid px-2 pt-2">
+      <div id="top-hud-strip">
+        <div class="top-hud-side top-hud-left"></div>
+        <div class="top-hud-time-wrap top-hud-clock-frame">
+          <div id="hud-stage" class="hud-stage-main">WAVE 1</div>
+          <span id="hud-timer">00:00</span>
+          <div class="hud-enemybar">
+            <img id="hud-enemy-icon" src="assets/UI/GUI Pro-FantsyRPG/Icon_PictoIcons/64/function_icon_skull.png" alt="Enemy" />
+            <span id="hud-enemies">0 / 100</span>
+          </div>
+        </div>
+        <div class="hud-goldbar hud-goldbar-under">
+          <img id="hud-gold-icon" src="assets/UI/GUI Pro-FantsyRPG/UI_Etc/Resource_Icon_Coins.png" alt="Gold" />
+          <span id="hud-gold">100</span>
+          <span class="hud-resource-sep"></span>
+          <img id="hud-mana-icon" src="assets/UI/GUI Pro-FantsyRPG/Icon_ItemIcons/Shadow/64/icon_gem_0_purple.png" alt="Mana Stone" />
+          <span id="hud-mana">0</span>
+        </div>
+        <div class="top-hud-side top-hud-gold"></div>
+      </div>
+      <button id="btn-speed" class="hud-speed-btn" type="button" aria-label="배속 변경">></button>
+      <span id="hud-phase" class="meta-hidden">Prep</span>
+      <span id="hud-spawned" class="meta-hidden">0</span>
+      <span id="hud-kills" class="meta-hidden">0</span>
+    </div>
+
+    <aside id="hud-leftbar" class="hud-side-panel hidden">
+      <div id="hud-unit-panel" class="hud-unit-panel hidden">
+        <div class="hud-card p-3 unit-info-shell">
+          <div class="d-flex justify-content-between align-items-center mb-2">
+            <div class="unit-title mb-0">UNIT INFO</div>
+            <button id="btn-close-unit" class="panel-icon-btn panel-icon-close" aria-label="유닛 정보 닫기"></button>
+          </div>
+          <div class="unit-main-row">
+            <div id="hud-selected" class="unit-main">선택 영웅</div>
+            <div id="hud-selected-element" class="unit-element-pill hidden">
+              <img id="hud-selected-element-icon" src="assets/UI/user_icons/elements/fire_01.png" alt="속성">
+              <span id="hud-selected-element-text">불</span>
+            </div>
+          </div>
+          <div class="unit-grid mt-2">
+            <div id="hud-selected-stats" class="unit-chip unit-chip-wide unit-stats-surface">공격력 - | 공속 - | 사거리 -</div>
+          </div>
+          <div id="hud-skills" class="unit-skills hidden mt-2" aria-label="유닛 스킬 정보">
+            <div id="hud-skills-list" class="unit-skills-list"></div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <div id="hud-bottombar" class="container-fluid px-2 pb-2">
+      <div class="bottom-controls-wrap p-2">
+        <div class="controls-anchor action-stack">
+          <button id="btn-ready" class="btn control-side action-btn-square">
+            <img class="action-btn-icon" src="assets/UI/GUI Pro-FantsyRPG/Icon_ItemIcons/NoShadow/256/icon_flag_sword.png" alt="">
+            <span class="action-btn-label">준비완료</span>
+          </button>
+          <button id="btn-draw" class="btn control-summon">
+            <img class="action-btn-icon" src="assets/UI/GUI Pro-FantsyRPG/Icon_ItemIcons/NoShadow/256/icon_book_0.png" alt="">
+            <span class="action-btn-row">
+              <span class="action-btn-label">소환</span>
+              <span class="action-btn-sub">
+                <img src="assets/UI/GUI Pro-FantsyRPG/UI_Etc/Resource_Icon_Coins.png" alt="">
+                <span>10</span>
+              </span>
+            </span>
+          </button>
+          <button id="btn-upgrade" class="btn control-side action-btn-square">
+            <img class="action-btn-icon" src="assets/UI/GUI Pro-FantsyRPG/Icon_ItemIcons/NoShadow/256/icon_anvil.png" alt="">
+            <span class="action-btn-label">강화</span>
+          </button>
+          <button id="btn-sell" class="btn control-side action-btn-square">
+            <img class="action-btn-icon" src="assets/UI/GUI Pro-FantsyRPG/Icon_ItemIcons/NoShadow/256/icon_coins_pouch.png" alt="">
+            <span class="action-btn-label">판매</span>
+          </button>
+          <button id="btn-shop" class="btn control-side action-btn-square">
+            <img class="action-btn-icon" src="assets/UI/GUI Pro-FantsyRPG/Icon_ItemIcons/NoShadow/256/icon_house.png" alt="">
+            <span class="action-btn-label">상점</span>
+          </button>
+          <div class="action-utility action-btn-square-wrap">
+            <button id="btn-settings" class="btn control-side action-btn-square">
+              <img class="action-btn-icon" src="assets/UI/GUI Pro-FantsyRPG/Icon_ItemIcons/NoShadow/256/icon_house_castle.png" alt="">
+              <span class="action-btn-label">설정</span>
+            </button>
+            <div id="popup-settings" class="settings-popup hidden">
+              <div class="settings-popup-head">
+                <span class="settings-popup-title">설정</span>
+                <button id="btn-close-settings" class="panel-icon-btn panel-icon-close" aria-label="설정 닫기"></button>
+              </div>
+              <div class="settings-popup-body">
+                <button id="btn-deck-view" class="btn settings-item">덱보기</button>
+                <button id="btn-stats-view" class="btn settings-item">통계</button>
+                <button id="btn-exit" class="btn settings-item">재시작</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="popup-deck" class="deck-popup hidden">
+      <div class="deck-panel">
+        <div class="deck-head">
+          <div class="deck-title">덱 보기</div>
+          <button id="btn-close-deck" class="panel-icon-btn panel-icon-close" aria-label="덱 보기 닫기"></button>
+        </div>
+        <div class="deck-toolbar">
+          <button id="btn-sort-element" class="deck-sort-btn is-active sort-asc" type="button">
+            <span>속성순</span>
+            <span class="sort-chevrons" aria-hidden="true"><i class="up"></i><i class="down"></i></span>
+          </button>
+          <button id="btn-sort-rank" class="deck-sort-btn sort-asc" type="button">
+            <span>등급순</span>
+            <span class="sort-chevrons" aria-hidden="true"><i class="up"></i><i class="down"></i></span>
+          </button>
+          <button id="btn-toggle-deck-filter" class="deck-filter-toggle" type="button">필터</button>
+        </div>
+        <div id="deck-filter-panel" class="deck-filter-panel hidden">
+          <div class="deck-filter-section">
+            <div class="deck-filter-title-row">
+              <span class="deck-filter-title">속성</span>
+              <button id="btn-reset-element-filter" class="deck-filter-reset-btn" type="button">초기화</button>
+            </div>
+            <div class="deck-elements">
+              <button class="deck-element-btn" data-element="fire" aria-label="불"><img src="assets/UI/user_icons/elements/fire_01.png" alt="불"></button>
+              <button class="deck-element-btn" data-element="ice" aria-label="얼음"><img src="assets/UI/user_icons/elements/ice_01.png" alt="얼음"></button>
+              <button class="deck-element-btn" data-element="wind" aria-label="바람"><img src="assets/UI/user_icons/elements/wind_01.png" alt="바람"></button>
+              <button class="deck-element-btn" data-element="earth" aria-label="땅"><img src="assets/UI/user_icons/elements/earth_01.png" alt="땅"></button>
+              <button class="deck-element-btn" data-element="light" aria-label="빛"><img src="assets/UI/user_icons/elements/light_01.png" alt="빛"></button>
+              <button class="deck-element-btn" data-element="dark" aria-label="어둠"><img src="assets/UI/user_icons/elements/dark_01.png" alt="어둠"></button>
+            </div>
+          </div>
+          <div class="deck-filter-section">
+            <div class="deck-filter-title-row">
+              <span class="deck-filter-title">등급</span>
+              <button id="btn-reset-rank-filter" class="deck-filter-reset-btn" type="button">초기화</button>
+            </div>
+            <div class="deck-ranks">
+              <button class="deck-rank-filter-btn" data-rank="N" type="button">N</button>
+              <button class="deck-rank-filter-btn" data-rank="R" type="button">R</button>
+              <button class="deck-rank-filter-btn" data-rank="SR" type="button">SR</button>
+              <button class="deck-rank-filter-btn" data-rank="SSR" type="button">SSR</button>
+              <button class="deck-rank-filter-btn" data-rank="UR" type="button">UR</button>
+              <button class="deck-rank-filter-btn" data-rank="LR" type="button">LR</button>
+            </div>
+          </div>
+        </div>
+        <div class="deck-scroll">
+          <div id="deck-grid" class="deck-grid"></div>
+          <div id="deck-empty" class="deck-empty hidden">현재 사용 가능한 유닛이 없습니다.</div>
+        </div>
+      </div>
+    </div>
+
+    <div id="popup-shop" class="deck-popup hidden">
+      <div class="deck-panel shop-panel">
+        <div class="deck-head">
+          <div class="deck-title">상점</div>
+          <button id="btn-close-shop" class="panel-icon-btn panel-icon-close" aria-label="상점 닫기"></button>
+        </div>
+        <div class="shop-subhead">
+          <span>SSR 이상 유닛만 구매 가능</span>
+          <span class="shop-mana-pill">
+            <img src="assets/UI/GUI Pro-FantsyRPG/Icon_ItemIcons/Shadow/64/icon_gem_0_purple.png" alt="마정석">
+            <strong id="shop-mana-display">0</strong>
+          </span>
+        </div>
+        <div class="deck-scroll">
+          <div id="shop-grid" class="deck-grid shop-grid"></div>
+          <div id="shop-empty" class="deck-empty hidden">구매 가능한 유닛이 없습니다.</div>
+        </div>
+      </div>
+    </div>
+
+    <div id="popup-stats" class="deck-popup hidden">
+      <div class="deck-panel stats-panel">
+        <div class="deck-head">
+          <div class="deck-title">통계</div>
+          <button id="btn-close-stats" class="panel-icon-btn panel-icon-close" aria-label="통계 닫기"></button>
+        </div>
+        <div class="stats-tabs">
+          <button id="btn-stats-tab-log" class="stats-tab-btn is-active" data-stats-tab="log" type="button">소환로그</button>
+          <button id="btn-stats-tab-resource" class="stats-tab-btn" data-stats-tab="resource" type="button">재화통계</button>
+          <button id="btn-stats-tab-allies" class="stats-tab-btn" data-stats-tab="allies" type="button">아군유닛통계</button>
+        </div>
+        <div class="deck-scroll stats-scroll">
+          <div id="stats-pane-log" class="stats-pane">
+            <div id="stats-log-list" class="stats-list"></div>
+          </div>
+          <div id="stats-pane-resource" class="stats-pane hidden">
+            <div id="stats-resource-view" class="stats-resource-view"></div>
+          </div>
+          <div id="stats-pane-allies" class="stats-pane hidden">
+            <div id="stats-allies-view" class="stats-allies-view"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="popup-shop-detail" class="popup-panel hidden">
+      <div class="hud-card p-3 shop-detail-card">
+        <div class="d-flex justify-content-between align-items-center mb-2">
+          <div class="hud-title mb-0">유닛 정보</div>
+          <button id="btn-close-shop-detail" class="panel-icon-btn panel-icon-close" aria-label="상점 유닛 정보 닫기"></button>
+        </div>
+        <div class="shop-detail-preview-wrap">
+          <img id="shop-detail-preview" class="shop-detail-preview" src="" alt="유닛 미리보기">
+        </div>
+        <div id="shop-detail-main" class="shop-detail-main mt-2">-</div>
+        <div id="shop-detail-stats" class="shop-detail-stats mt-1">-</div>
+        <div id="shop-detail-skills" class="shop-detail-skills mt-2"></div>
+        <div class="shop-detail-price mt-2">
+          <img src="assets/UI/GUI Pro-FantsyRPG/Icon_ItemIcons/Shadow/64/icon_gem_0_purple.png" alt="마정석">
+          <span id="shop-detail-price">0</span>
+        </div>
+        <div class="shop-detail-actions mt-3">
+          <button id="btn-confirm-shop-buy" class="btn shop-btn-confirm">구매</button>
+          <button id="btn-cancel-shop-buy" class="btn shop-btn-cancel">취소</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="popup-backdrop" class="popup-backdrop hidden"></div>
+
+    <div id="popup-battle" class="popup-panel hidden">
+      <div class="hud-card p-3">
+        <div class="d-flex justify-content-between align-items-center mb-2">
+          <div class="hud-title mb-0">전투 정보</div>
+          <button id="btn-close-battle" class="btn btn-sm btn-outline-light">닫기</button>
+        </div>
+        <div id="hud-enemy-detail" class="small mb-2">현재 적 0 / 누적 스폰 0 / 누적 처치 0 / 이번 전투 처치 0</div>
+        <div id="hud-last-draw" class="small text-secondary">아직 뽑기 기록이 없습니다.</div>
+      </div>
+    </div>
+
+    <div id="popup-sell" class="popup-panel hidden">
+      <div class="hud-card p-3 sell-popup-card">
+        <div class="d-flex justify-content-between align-items-center mb-2">
+          <div class="hud-title mb-0">판매 확인</div>
+          <button id="btn-close-sell" class="panel-icon-btn panel-icon-close" aria-label="판매 확인 닫기"></button>
+        </div>
+        <div id="hud-sell-message" class="small mb-2 sell-message">선택 유닛 판매 정보를 확인하세요.</div>
+        <div id="sell-ssr-option" class="form-check mb-3 sell-ssr-option">
+          <input class="form-check-input sell-ssr-check" type="checkbox" id="sell-exclude-ssr">
+          <label class="form-check-label sell-ssr-label" for="sell-exclude-ssr">SSR 제외</label>
+        </div>
+        <div id="hud-sell-total" class="small mb-3 sell-total">판매 금액: 0G</div>
+        <div class="sell-actions">
+          <button id="btn-cancel-sell" class="btn sell-action-btn sell-action-cancel">취소</button>
+          <button id="btn-confirm-sell" class="btn sell-action-btn sell-action-confirm">확인 판매</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="popup-enhance" class="popup-panel hidden">
+      <div class="hud-card p-3 enhance-panel">
+        <div class="d-flex justify-content-between align-items-center mb-2">
+          <div class="hud-title mb-0">속성 강화</div>
+          <button id="btn-close-enhance" class="panel-icon-btn panel-icon-close" aria-label="강화 닫기"></button>
+        </div>
+        <div class="enhance-grid">
+          <button id="btn-enhance-fire" class="enhance-card" type="button">
+            <img src="assets/UI/user_icons/elements/fire_01.png" alt="불">
+            <div id="enhance-level-fire" class="enhance-level">Lv.0</div>
+            <div id="enhance-rate-fire" class="enhance-rate">성공 100%</div>
+            <div id="enhance-break-fire" class="enhance-break hidden"></div>
+            <div class="enhance-cost-row">
+              <img src="assets/UI/GUI Pro-FantsyRPG/UI_Etc/Resource_Icon_Coins.png" alt="골드">
+              <span id="enhance-cost-fire">5</span>
+            </div>
+          </button>
+          <button id="btn-enhance-ice" class="enhance-card" type="button">
+            <img src="assets/UI/user_icons/elements/ice_01.png" alt="얼음">
+            <div id="enhance-level-ice" class="enhance-level">Lv.0</div>
+            <div id="enhance-rate-ice" class="enhance-rate">성공 100%</div>
+            <div id="enhance-break-ice" class="enhance-break hidden"></div>
+            <div class="enhance-cost-row">
+              <img src="assets/UI/GUI Pro-FantsyRPG/UI_Etc/Resource_Icon_Coins.png" alt="골드">
+              <span id="enhance-cost-ice">5</span>
+            </div>
+          </button>
+          <button id="btn-enhance-wind" class="enhance-card" type="button">
+            <img src="assets/UI/user_icons/elements/wind_01.png" alt="바람">
+            <div id="enhance-level-wind" class="enhance-level">Lv.0</div>
+            <div id="enhance-rate-wind" class="enhance-rate">성공 100%</div>
+            <div id="enhance-break-wind" class="enhance-break hidden"></div>
+            <div class="enhance-cost-row">
+              <img src="assets/UI/GUI Pro-FantsyRPG/UI_Etc/Resource_Icon_Coins.png" alt="골드">
+              <span id="enhance-cost-wind">5</span>
+            </div>
+          </button>
+          <button id="btn-enhance-earth" class="enhance-card" type="button">
+            <img src="assets/UI/user_icons/elements/earth_01.png" alt="땅">
+            <div id="enhance-level-earth" class="enhance-level">Lv.0</div>
+            <div id="enhance-rate-earth" class="enhance-rate">성공 100%</div>
+            <div id="enhance-break-earth" class="enhance-break hidden"></div>
+            <div class="enhance-cost-row">
+              <img src="assets/UI/GUI Pro-FantsyRPG/UI_Etc/Resource_Icon_Coins.png" alt="골드">
+              <span id="enhance-cost-earth">5</span>
+            </div>
+          </button>
+          <button id="btn-enhance-light" class="enhance-card" type="button">
+            <img src="assets/UI/user_icons/elements/light_01.png" alt="빛">
+            <div id="enhance-level-light" class="enhance-level">Lv.0</div>
+            <div id="enhance-rate-light" class="enhance-rate">성공 100%</div>
+            <div id="enhance-break-light" class="enhance-break hidden"></div>
+            <div class="enhance-cost-row">
+              <img src="assets/UI/GUI Pro-FantsyRPG/Icon_ItemIcons/Shadow/64/icon_gem_0_purple.png" alt="마정석">
+              <span id="enhance-cost-light">5</span>
+            </div>
+          </button>
+          <button id="btn-enhance-dark" class="enhance-card" type="button">
+            <img src="assets/UI/user_icons/elements/dark_01.png" alt="어둠">
+            <div id="enhance-level-dark" class="enhance-level">Lv.0</div>
+            <div id="enhance-rate-dark" class="enhance-rate">성공 100%</div>
+            <div id="enhance-break-dark" class="enhance-break hidden"></div>
+            <div class="enhance-cost-row">
+              <img src="assets/UI/GUI Pro-FantsyRPG/Icon_ItemIcons/Shadow/64/icon_gem_0_purple.png" alt="마정석">
+              <span id="enhance-cost-dark">5</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="popup-restart-confirm" class="popup-panel hidden">
+      <div class="hud-card p-3 restart-popup-card">
+        <div class="d-flex justify-content-between align-items-center mb-2">
+          <div class="hud-title mb-0">재시작 확인</div>
+          <button id="btn-close-restart-confirm" class="panel-icon-btn panel-icon-close" aria-label="재시작 확인 닫기"></button>
+        </div>
+        <div class="restart-confirm-message mb-3">현재 진행 중인 전투를 종료하고 처음부터 다시 시작할까요?</div>
+        <div class="sell-actions">
+          <button id="btn-cancel-restart" class="btn sell-action-btn sell-action-cancel">취소</button>
+          <button id="btn-confirm-restart" class="btn sell-action-btn sell-action-confirm">재시작</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="command-popup" class="command-popup hidden">
+      <button id="btn-command-move" class="btn command-btn-move">이동</button>
+    </div>
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.90.0/dist/phaser.min.js"></script>
+  <script src="js/game-constants.js"></script>
+  <script src="js/game-utils.js"></script>
+  <script src="js/main-scene.js"></script>
+  <script src="js/game-bootstrap.js"></script>
+  <script src="main.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>

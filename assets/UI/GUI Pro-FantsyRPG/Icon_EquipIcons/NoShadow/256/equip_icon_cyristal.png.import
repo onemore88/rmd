@@ -1,0 +1,34 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://8gri7puce6ys"
+path="res://.godot/imported/equip_icon_cyristal.png-0791eace5c11f9f5962bdf8544ef22c2.ctex"
+metadata={
+"vram_texture": false
+}
+
+[deps]
+
+source_file="res://Assets/GUI Pro-FantsyRPG/Icon_EquipIcons/NoShadow/256/equip_icon_cyristal.png"
+dest_files=["res://.godot/imported/equip_icon_cyristal.png-0791eace5c11f9f5962bdf8544ef22c2.ctex"]
+
+[params]
+
+compress/mode=0
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=false
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=1

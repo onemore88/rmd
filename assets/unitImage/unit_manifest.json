@@ -1,0 +1,3287 @@
+﻿{
+    "version":  1,
+    "generated_at":  "2026-02-11T20:21:10",
+    "naming_rule":  {
+                        "rank_code":  "001~006",
+                        "element_code":  "100~600",
+                        "unit_serial":  "00001~00005",
+                        "unit_id_example":  "00110000001",
+                        "path_pattern":  "assets/unitImage/unitLibrary/{rank_code}/{element_code}/{unit_serial}/{idle|attack}"
+                    },
+    "rank_map":  {
+                     "001":  "N",
+                     "002":  "R",
+                     "003":  "SR",
+                     "004":  "SSR",
+                     "005":  "UR",
+                     "006":  "LR"
+                 },
+    "element_map":  {
+                        "100":  {
+                                    "key":  "fire",
+                                    "name_ko":  "불"
+                                },
+                        "200":  {
+                                    "key":  "ice",
+                                    "name_ko":  "얼음"
+                                },
+                        "300":  {
+                                    "key":  "wind",
+                                    "name_ko":  "바람"
+                                },
+                        "400":  {
+                                    "key":  "earth",
+                                    "name_ko":  "땅"
+                                },
+                        "500":  {
+                                    "key":  "light",
+                                    "name_ko":  "빛"
+                                },
+                        "600":  {
+                                    "key":  "dark",
+                                    "name_ko":  "어둠"
+                                }
+                    },
+    "units":  [
+                  {
+                      "unit_id":  "00110000001",
+                      "rank_code":  "001",
+                      "rank":  "N",
+                      "element_code":  "100",
+                      "element":  "fire",
+                      "element_ko":  "불",
+                      "serial":  "00001",
+                      "asset_path":  "assets/unitImage/unitLibrary/001/100/00001",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/001/100/00001/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/001/100/00001/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00110000002",
+                      "rank_code":  "001",
+                      "rank":  "N",
+                      "element_code":  "100",
+                      "element":  "fire",
+                      "element_ko":  "불",
+                      "serial":  "00002",
+                      "asset_path":  "assets/unitImage/unitLibrary/001/100/00002",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/001/100/00002/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/001/100/00002/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00110000003",
+                      "rank_code":  "001",
+                      "rank":  "N",
+                      "element_code":  "100",
+                      "element":  "fire",
+                      "element_ko":  "불",
+                      "serial":  "00003",
+                      "asset_path":  "assets/unitImage/unitLibrary/001/100/00003",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/001/100/00003/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/001/100/00003/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00110000004",
+                      "rank_code":  "001",
+                      "rank":  "N",
+                      "element_code":  "100",
+                      "element":  "fire",
+                      "element_ko":  "불",
+                      "serial":  "00004",
+                      "asset_path":  "assets/unitImage/unitLibrary/001/100/00004",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/001/100/00004/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/001/100/00004/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00110000005",
+                      "rank_code":  "001",
+                      "rank":  "N",
+                      "element_code":  "100",
+                      "element":  "fire",
+                      "element_ko":  "불",
+                      "serial":  "00005",
+                      "asset_path":  "assets/unitImage/unitLibrary/001/100/00005",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/001/100/00005/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/001/100/00005/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00120000001",
+                      "rank_code":  "001",
+                      "rank":  "N",
+                      "element_code":  "200",
+                      "element":  "ice",
+                      "element_ko":  "얼음",
+                      "serial":  "00001",
+                      "asset_path":  "assets/unitImage/unitLibrary/001/200/00001",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/001/200/00001/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/001/200/00001/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00120000002",
+                      "rank_code":  "001",
+                      "rank":  "N",
+                      "element_code":  "200",
+                      "element":  "ice",
+                      "element_ko":  "얼음",
+                      "serial":  "00002",
+                      "asset_path":  "assets/unitImage/unitLibrary/001/200/00002",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/001/200/00002/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/001/200/00002/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00120000003",
+                      "rank_code":  "001",
+                      "rank":  "N",
+                      "element_code":  "200",
+                      "element":  "ice",
+                      "element_ko":  "얼음",
+                      "serial":  "00003",
+                      "asset_path":  "assets/unitImage/unitLibrary/001/200/00003",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/001/200/00003/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/001/200/00003/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00120000004",
+                      "rank_code":  "001",
+                      "rank":  "N",
+                      "element_code":  "200",
+                      "element":  "ice",
+                      "element_ko":  "얼음",
+                      "serial":  "00004",
+                      "asset_path":  "assets/unitImage/unitLibrary/001/200/00004",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/001/200/00004/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/001/200/00004/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00120000005",
+                      "rank_code":  "001",
+                      "rank":  "N",
+                      "element_code":  "200",
+                      "element":  "ice",
+                      "element_ko":  "얼음",
+                      "serial":  "00005",
+                      "asset_path":  "assets/unitImage/unitLibrary/001/200/00005",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/001/200/00005/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/001/200/00005/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00130000001",
+                      "rank_code":  "001",
+                      "rank":  "N",
+                      "element_code":  "300",
+                      "element":  "wind",
+                      "element_ko":  "바람",
+                      "serial":  "00001",
+                      "asset_path":  "assets/unitImage/unitLibrary/001/300/00001",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/001/300/00001/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/001/300/00001/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00130000002",
+                      "rank_code":  "001",
+                      "rank":  "N",
+                      "element_code":  "300",
+                      "element":  "wind",
+                      "element_ko":  "바람",
+                      "serial":  "00002",
+                      "asset_path":  "assets/unitImage/unitLibrary/001/300/00002",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/001/300/00002/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/001/300/00002/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00130000003",
+                      "rank_code":  "001",
+                      "rank":  "N",
+                      "element_code":  "300",
+                      "element":  "wind",
+                      "element_ko":  "바람",
+                      "serial":  "00003",
+                      "asset_path":  "assets/unitImage/unitLibrary/001/300/00003",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/001/300/00003/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/001/300/00003/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00130000004",
+                      "rank_code":  "001",
+                      "rank":  "N",
+                      "element_code":  "300",
+                      "element":  "wind",
+                      "element_ko":  "바람",
+                      "serial":  "00004",
+                      "asset_path":  "assets/unitImage/unitLibrary/001/300/00004",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/001/300/00004/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/001/300/00004/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00130000005",
+                      "rank_code":  "001",
+                      "rank":  "N",
+                      "element_code":  "300",
+                      "element":  "wind",
+                      "element_ko":  "바람",
+                      "serial":  "00005",
+                      "asset_path":  "assets/unitImage/unitLibrary/001/300/00005",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/001/300/00005/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/001/300/00005/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00140000001",
+                      "rank_code":  "001",
+                      "rank":  "N",
+                      "element_code":  "400",
+                      "element":  "earth",
+                      "element_ko":  "땅",
+                      "serial":  "00001",
+                      "asset_path":  "assets/unitImage/unitLibrary/001/400/00001",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/001/400/00001/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/001/400/00001/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00140000002",
+                      "rank_code":  "001",
+                      "rank":  "N",
+                      "element_code":  "400",
+                      "element":  "earth",
+                      "element_ko":  "땅",
+                      "serial":  "00002",
+                      "asset_path":  "assets/unitImage/unitLibrary/001/400/00002",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/001/400/00002/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/001/400/00002/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00140000003",
+                      "rank_code":  "001",
+                      "rank":  "N",
+                      "element_code":  "400",
+                      "element":  "earth",
+                      "element_ko":  "땅",
+                      "serial":  "00003",
+                      "asset_path":  "assets/unitImage/unitLibrary/001/400/00003",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/001/400/00003/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/001/400/00003/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00140000004",
+                      "rank_code":  "001",
+                      "rank":  "N",
+                      "element_code":  "400",
+                      "element":  "earth",
+                      "element_ko":  "땅",
+                      "serial":  "00004",
+                      "asset_path":  "assets/unitImage/unitLibrary/001/400/00004",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/001/400/00004/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/001/400/00004/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00140000005",
+                      "rank_code":  "001",
+                      "rank":  "N",
+                      "element_code":  "400",
+                      "element":  "earth",
+                      "element_ko":  "땅",
+                      "serial":  "00005",
+                      "asset_path":  "assets/unitImage/unitLibrary/001/400/00005",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/001/400/00005/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/001/400/00005/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00150000001",
+                      "rank_code":  "001",
+                      "rank":  "N",
+                      "element_code":  "500",
+                      "element":  "light",
+                      "element_ko":  "빛",
+                      "serial":  "00001",
+                      "asset_path":  "assets/unitImage/unitLibrary/001/500/00001",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/001/500/00001/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/001/500/00001/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00150000002",
+                      "rank_code":  "001",
+                      "rank":  "N",
+                      "element_code":  "500",
+                      "element":  "light",
+                      "element_ko":  "빛",
+                      "serial":  "00002",
+                      "asset_path":  "assets/unitImage/unitLibrary/001/500/00002",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/001/500/00002/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/001/500/00002/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00150000003",
+                      "rank_code":  "001",
+                      "rank":  "N",
+                      "element_code":  "500",
+                      "element":  "light",
+                      "element_ko":  "빛",
+                      "serial":  "00003",
+                      "asset_path":  "assets/unitImage/unitLibrary/001/500/00003",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/001/500/00003/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/001/500/00003/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00150000004",
+                      "rank_code":  "001",
+                      "rank":  "N",
+                      "element_code":  "500",
+                      "element":  "light",
+                      "element_ko":  "빛",
+                      "serial":  "00004",
+                      "asset_path":  "assets/unitImage/unitLibrary/001/500/00004",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/001/500/00004/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/001/500/00004/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00150000005",
+                      "rank_code":  "001",
+                      "rank":  "N",
+                      "element_code":  "500",
+                      "element":  "light",
+                      "element_ko":  "빛",
+                      "serial":  "00005",
+                      "asset_path":  "assets/unitImage/unitLibrary/001/500/00005",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/001/500/00005/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/001/500/00005/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00160000001",
+                      "rank_code":  "001",
+                      "rank":  "N",
+                      "element_code":  "600",
+                      "element":  "dark",
+                      "element_ko":  "어둠",
+                      "serial":  "00001",
+                      "asset_path":  "assets/unitImage/unitLibrary/001/600/00001",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/001/600/00001/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/001/600/00001/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00160000002",
+                      "rank_code":  "001",
+                      "rank":  "N",
+                      "element_code":  "600",
+                      "element":  "dark",
+                      "element_ko":  "어둠",
+                      "serial":  "00002",
+                      "asset_path":  "assets/unitImage/unitLibrary/001/600/00002",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/001/600/00002/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/001/600/00002/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00160000003",
+                      "rank_code":  "001",
+                      "rank":  "N",
+                      "element_code":  "600",
+                      "element":  "dark",
+                      "element_ko":  "어둠",
+                      "serial":  "00003",
+                      "asset_path":  "assets/unitImage/unitLibrary/001/600/00003",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/001/600/00003/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/001/600/00003/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00160000004",
+                      "rank_code":  "001",
+                      "rank":  "N",
+                      "element_code":  "600",
+                      "element":  "dark",
+                      "element_ko":  "어둠",
+                      "serial":  "00004",
+                      "asset_path":  "assets/unitImage/unitLibrary/001/600/00004",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/001/600/00004/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/001/600/00004/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00160000005",
+                      "rank_code":  "001",
+                      "rank":  "N",
+                      "element_code":  "600",
+                      "element":  "dark",
+                      "element_ko":  "어둠",
+                      "serial":  "00005",
+                      "asset_path":  "assets/unitImage/unitLibrary/001/600/00005",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/001/600/00005/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/001/600/00005/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00210000001",
+                      "rank_code":  "002",
+                      "rank":  "R",
+                      "element_code":  "100",
+                      "element":  "fire",
+                      "element_ko":  "불",
+                      "serial":  "00001",
+                      "asset_path":  "assets/unitImage/unitLibrary/002/100/00001",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/002/100/00001/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/002/100/00001/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00210000002",
+                      "rank_code":  "002",
+                      "rank":  "R",
+                      "element_code":  "100",
+                      "element":  "fire",
+                      "element_ko":  "불",
+                      "serial":  "00002",
+                      "asset_path":  "assets/unitImage/unitLibrary/002/100/00002",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/002/100/00002/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/002/100/00002/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00210000003",
+                      "rank_code":  "002",
+                      "rank":  "R",
+                      "element_code":  "100",
+                      "element":  "fire",
+                      "element_ko":  "불",
+                      "serial":  "00003",
+                      "asset_path":  "assets/unitImage/unitLibrary/002/100/00003",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/002/100/00003/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/002/100/00003/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00210000004",
+                      "rank_code":  "002",
+                      "rank":  "R",
+                      "element_code":  "100",
+                      "element":  "fire",
+                      "element_ko":  "불",
+                      "serial":  "00004",
+                      "asset_path":  "assets/unitImage/unitLibrary/002/100/00004",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/002/100/00004/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/002/100/00004/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00210000005",
+                      "rank_code":  "002",
+                      "rank":  "R",
+                      "element_code":  "100",
+                      "element":  "fire",
+                      "element_ko":  "불",
+                      "serial":  "00005",
+                      "asset_path":  "assets/unitImage/unitLibrary/002/100/00005",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/002/100/00005/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/002/100/00005/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00220000001",
+                      "rank_code":  "002",
+                      "rank":  "R",
+                      "element_code":  "200",
+                      "element":  "ice",
+                      "element_ko":  "얼음",
+                      "serial":  "00001",
+                      "asset_path":  "assets/unitImage/unitLibrary/002/200/00001",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/002/200/00001/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/002/200/00001/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00220000002",
+                      "rank_code":  "002",
+                      "rank":  "R",
+                      "element_code":  "200",
+                      "element":  "ice",
+                      "element_ko":  "얼음",
+                      "serial":  "00002",
+                      "asset_path":  "assets/unitImage/unitLibrary/002/200/00002",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/002/200/00002/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/002/200/00002/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00220000003",
+                      "rank_code":  "002",
+                      "rank":  "R",
+                      "element_code":  "200",
+                      "element":  "ice",
+                      "element_ko":  "얼음",
+                      "serial":  "00003",
+                      "asset_path":  "assets/unitImage/unitLibrary/002/200/00003",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/002/200/00003/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/002/200/00003/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00220000004",
+                      "rank_code":  "002",
+                      "rank":  "R",
+                      "element_code":  "200",
+                      "element":  "ice",
+                      "element_ko":  "얼음",
+                      "serial":  "00004",
+                      "asset_path":  "assets/unitImage/unitLibrary/002/200/00004",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/002/200/00004/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/002/200/00004/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00220000005",
+                      "rank_code":  "002",
+                      "rank":  "R",
+                      "element_code":  "200",
+                      "element":  "ice",
+                      "element_ko":  "얼음",
+                      "serial":  "00005",
+                      "asset_path":  "assets/unitImage/unitLibrary/002/200/00005",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/002/200/00005/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/002/200/00005/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00230000001",
+                      "rank_code":  "002",
+                      "rank":  "R",
+                      "element_code":  "300",
+                      "element":  "wind",
+                      "element_ko":  "바람",
+                      "serial":  "00001",
+                      "asset_path":  "assets/unitImage/unitLibrary/002/300/00001",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/002/300/00001/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/002/300/00001/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00230000002",
+                      "rank_code":  "002",
+                      "rank":  "R",
+                      "element_code":  "300",
+                      "element":  "wind",
+                      "element_ko":  "바람",
+                      "serial":  "00002",
+                      "asset_path":  "assets/unitImage/unitLibrary/002/300/00002",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/002/300/00002/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/002/300/00002/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00230000003",
+                      "rank_code":  "002",
+                      "rank":  "R",
+                      "element_code":  "300",
+                      "element":  "wind",
+                      "element_ko":  "바람",
+                      "serial":  "00003",
+                      "asset_path":  "assets/unitImage/unitLibrary/002/300/00003",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/002/300/00003/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/002/300/00003/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00230000004",
+                      "rank_code":  "002",
+                      "rank":  "R",
+                      "element_code":  "300",
+                      "element":  "wind",
+                      "element_ko":  "바람",
+                      "serial":  "00004",
+                      "asset_path":  "assets/unitImage/unitLibrary/002/300/00004",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/002/300/00004/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/002/300/00004/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00230000005",
+                      "rank_code":  "002",
+                      "rank":  "R",
+                      "element_code":  "300",
+                      "element":  "wind",
+                      "element_ko":  "바람",
+                      "serial":  "00005",
+                      "asset_path":  "assets/unitImage/unitLibrary/002/300/00005",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/002/300/00005/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/002/300/00005/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00240000001",
+                      "rank_code":  "002",
+                      "rank":  "R",
+                      "element_code":  "400",
+                      "element":  "earth",
+                      "element_ko":  "땅",
+                      "serial":  "00001",
+                      "asset_path":  "assets/unitImage/unitLibrary/002/400/00001",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/002/400/00001/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/002/400/00001/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00240000002",
+                      "rank_code":  "002",
+                      "rank":  "R",
+                      "element_code":  "400",
+                      "element":  "earth",
+                      "element_ko":  "땅",
+                      "serial":  "00002",
+                      "asset_path":  "assets/unitImage/unitLibrary/002/400/00002",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/002/400/00002/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/002/400/00002/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00240000003",
+                      "rank_code":  "002",
+                      "rank":  "R",
+                      "element_code":  "400",
+                      "element":  "earth",
+                      "element_ko":  "땅",
+                      "serial":  "00003",
+                      "asset_path":  "assets/unitImage/unitLibrary/002/400/00003",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/002/400/00003/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/002/400/00003/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00240000004",
+                      "rank_code":  "002",
+                      "rank":  "R",
+                      "element_code":  "400",
+                      "element":  "earth",
+                      "element_ko":  "땅",
+                      "serial":  "00004",
+                      "asset_path":  "assets/unitImage/unitLibrary/002/400/00004",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/002/400/00004/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/002/400/00004/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00240000005",
+                      "rank_code":  "002",
+                      "rank":  "R",
+                      "element_code":  "400",
+                      "element":  "earth",
+                      "element_ko":  "땅",
+                      "serial":  "00005",
+                      "asset_path":  "assets/unitImage/unitLibrary/002/400/00005",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/002/400/00005/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/002/400/00005/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00250000001",
+                      "rank_code":  "002",
+                      "rank":  "R",
+                      "element_code":  "500",
+                      "element":  "light",
+                      "element_ko":  "빛",
+                      "serial":  "00001",
+                      "asset_path":  "assets/unitImage/unitLibrary/002/500/00001",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/002/500/00001/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/002/500/00001/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00250000002",
+                      "rank_code":  "002",
+                      "rank":  "R",
+                      "element_code":  "500",
+                      "element":  "light",
+                      "element_ko":  "빛",
+                      "serial":  "00002",
+                      "asset_path":  "assets/unitImage/unitLibrary/002/500/00002",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/002/500/00002/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/002/500/00002/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00250000003",
+                      "rank_code":  "002",
+                      "rank":  "R",
+                      "element_code":  "500",
+                      "element":  "light",
+                      "element_ko":  "빛",
+                      "serial":  "00003",
+                      "asset_path":  "assets/unitImage/unitLibrary/002/500/00003",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/002/500/00003/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/002/500/00003/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00250000004",
+                      "rank_code":  "002",
+                      "rank":  "R",
+                      "element_code":  "500",
+                      "element":  "light",
+                      "element_ko":  "빛",
+                      "serial":  "00004",
+                      "asset_path":  "assets/unitImage/unitLibrary/002/500/00004",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/002/500/00004/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/002/500/00004/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00250000005",
+                      "rank_code":  "002",
+                      "rank":  "R",
+                      "element_code":  "500",
+                      "element":  "light",
+                      "element_ko":  "빛",
+                      "serial":  "00005",
+                      "asset_path":  "assets/unitImage/unitLibrary/002/500/00005",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/002/500/00005/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/002/500/00005/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00260000001",
+                      "rank_code":  "002",
+                      "rank":  "R",
+                      "element_code":  "600",
+                      "element":  "dark",
+                      "element_ko":  "어둠",
+                      "serial":  "00001",
+                      "asset_path":  "assets/unitImage/unitLibrary/002/600/00001",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/002/600/00001/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/002/600/00001/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00260000002",
+                      "rank_code":  "002",
+                      "rank":  "R",
+                      "element_code":  "600",
+                      "element":  "dark",
+                      "element_ko":  "어둠",
+                      "serial":  "00002",
+                      "asset_path":  "assets/unitImage/unitLibrary/002/600/00002",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/002/600/00002/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/002/600/00002/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00260000003",
+                      "rank_code":  "002",
+                      "rank":  "R",
+                      "element_code":  "600",
+                      "element":  "dark",
+                      "element_ko":  "어둠",
+                      "serial":  "00003",
+                      "asset_path":  "assets/unitImage/unitLibrary/002/600/00003",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/002/600/00003/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/002/600/00003/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00260000004",
+                      "rank_code":  "002",
+                      "rank":  "R",
+                      "element_code":  "600",
+                      "element":  "dark",
+                      "element_ko":  "어둠",
+                      "serial":  "00004",
+                      "asset_path":  "assets/unitImage/unitLibrary/002/600/00004",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/002/600/00004/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/002/600/00004/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00260000005",
+                      "rank_code":  "002",
+                      "rank":  "R",
+                      "element_code":  "600",
+                      "element":  "dark",
+                      "element_ko":  "어둠",
+                      "serial":  "00005",
+                      "asset_path":  "assets/unitImage/unitLibrary/002/600/00005",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/002/600/00005/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/002/600/00005/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00310000001",
+                      "rank_code":  "003",
+                      "rank":  "SR",
+                      "element_code":  "100",
+                      "element":  "fire",
+                      "element_ko":  "불",
+                      "serial":  "00001",
+                      "asset_path":  "assets/unitImage/unitLibrary/003/100/00001",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/003/100/00001/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/003/100/00001/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00310000002",
+                      "rank_code":  "003",
+                      "rank":  "SR",
+                      "element_code":  "100",
+                      "element":  "fire",
+                      "element_ko":  "불",
+                      "serial":  "00002",
+                      "asset_path":  "assets/unitImage/unitLibrary/003/100/00002",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/003/100/00002/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/003/100/00002/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00310000003",
+                      "rank_code":  "003",
+                      "rank":  "SR",
+                      "element_code":  "100",
+                      "element":  "fire",
+                      "element_ko":  "불",
+                      "serial":  "00003",
+                      "asset_path":  "assets/unitImage/unitLibrary/003/100/00003",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/003/100/00003/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/003/100/00003/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00310000004",
+                      "rank_code":  "003",
+                      "rank":  "SR",
+                      "element_code":  "100",
+                      "element":  "fire",
+                      "element_ko":  "불",
+                      "serial":  "00004",
+                      "asset_path":  "assets/unitImage/unitLibrary/003/100/00004",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/003/100/00004/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/003/100/00004/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00310000005",
+                      "rank_code":  "003",
+                      "rank":  "SR",
+                      "element_code":  "100",
+                      "element":  "fire",
+                      "element_ko":  "불",
+                      "serial":  "00005",
+                      "asset_path":  "assets/unitImage/unitLibrary/003/100/00005",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/003/100/00005/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/003/100/00005/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00320000001",
+                      "rank_code":  "003",
+                      "rank":  "SR",
+                      "element_code":  "200",
+                      "element":  "ice",
+                      "element_ko":  "얼음",
+                      "serial":  "00001",
+                      "asset_path":  "assets/unitImage/unitLibrary/003/200/00001",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/003/200/00001/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/003/200/00001/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00320000002",
+                      "rank_code":  "003",
+                      "rank":  "SR",
+                      "element_code":  "200",
+                      "element":  "ice",
+                      "element_ko":  "얼음",
+                      "serial":  "00002",
+                      "asset_path":  "assets/unitImage/unitLibrary/003/200/00002",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/003/200/00002/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/003/200/00002/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00320000003",
+                      "rank_code":  "003",
+                      "rank":  "SR",
+                      "element_code":  "200",
+                      "element":  "ice",
+                      "element_ko":  "얼음",
+                      "serial":  "00003",
+                      "asset_path":  "assets/unitImage/unitLibrary/003/200/00003",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/003/200/00003/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/003/200/00003/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00320000004",
+                      "rank_code":  "003",
+                      "rank":  "SR",
+                      "element_code":  "200",
+                      "element":  "ice",
+                      "element_ko":  "얼음",
+                      "serial":  "00004",
+                      "asset_path":  "assets/unitImage/unitLibrary/003/200/00004",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/003/200/00004/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/003/200/00004/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00320000005",
+                      "rank_code":  "003",
+                      "rank":  "SR",
+                      "element_code":  "200",
+                      "element":  "ice",
+                      "element_ko":  "얼음",
+                      "serial":  "00005",
+                      "asset_path":  "assets/unitImage/unitLibrary/003/200/00005",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/003/200/00005/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/003/200/00005/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00330000001",
+                      "rank_code":  "003",
+                      "rank":  "SR",
+                      "element_code":  "300",
+                      "element":  "wind",
+                      "element_ko":  "바람",
+                      "serial":  "00001",
+                      "asset_path":  "assets/unitImage/unitLibrary/003/300/00001",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/003/300/00001/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/003/300/00001/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00330000002",
+                      "rank_code":  "003",
+                      "rank":  "SR",
+                      "element_code":  "300",
+                      "element":  "wind",
+                      "element_ko":  "바람",
+                      "serial":  "00002",
+                      "asset_path":  "assets/unitImage/unitLibrary/003/300/00002",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/003/300/00002/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/003/300/00002/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00330000003",
+                      "rank_code":  "003",
+                      "rank":  "SR",
+                      "element_code":  "300",
+                      "element":  "wind",
+                      "element_ko":  "바람",
+                      "serial":  "00003",
+                      "asset_path":  "assets/unitImage/unitLibrary/003/300/00003",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/003/300/00003/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/003/300/00003/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00330000004",
+                      "rank_code":  "003",
+                      "rank":  "SR",
+                      "element_code":  "300",
+                      "element":  "wind",
+                      "element_ko":  "바람",
+                      "serial":  "00004",
+                      "asset_path":  "assets/unitImage/unitLibrary/003/300/00004",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/003/300/00004/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/003/300/00004/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00330000005",
+                      "rank_code":  "003",
+                      "rank":  "SR",
+                      "element_code":  "300",
+                      "element":  "wind",
+                      "element_ko":  "바람",
+                      "serial":  "00005",
+                      "asset_path":  "assets/unitImage/unitLibrary/003/300/00005",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/003/300/00005/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/003/300/00005/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00340000001",
+                      "rank_code":  "003",
+                      "rank":  "SR",
+                      "element_code":  "400",
+                      "element":  "earth",
+                      "element_ko":  "땅",
+                      "serial":  "00001",
+                      "asset_path":  "assets/unitImage/unitLibrary/003/400/00001",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/003/400/00001/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/003/400/00001/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00340000002",
+                      "rank_code":  "003",
+                      "rank":  "SR",
+                      "element_code":  "400",
+                      "element":  "earth",
+                      "element_ko":  "땅",
+                      "serial":  "00002",
+                      "asset_path":  "assets/unitImage/unitLibrary/003/400/00002",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/003/400/00002/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/003/400/00002/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00340000003",
+                      "rank_code":  "003",
+                      "rank":  "SR",
+                      "element_code":  "400",
+                      "element":  "earth",
+                      "element_ko":  "땅",
+                      "serial":  "00003",
+                      "asset_path":  "assets/unitImage/unitLibrary/003/400/00003",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/003/400/00003/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/003/400/00003/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00340000004",
+                      "rank_code":  "003",
+                      "rank":  "SR",
+                      "element_code":  "400",
+                      "element":  "earth",
+                      "element_ko":  "땅",
+                      "serial":  "00004",
+                      "asset_path":  "assets/unitImage/unitLibrary/003/400/00004",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/003/400/00004/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/003/400/00004/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00340000005",
+                      "rank_code":  "003",
+                      "rank":  "SR",
+                      "element_code":  "400",
+                      "element":  "earth",
+                      "element_ko":  "땅",
+                      "serial":  "00005",
+                      "asset_path":  "assets/unitImage/unitLibrary/003/400/00005",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/003/400/00005/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/003/400/00005/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00350000001",
+                      "rank_code":  "003",
+                      "rank":  "SR",
+                      "element_code":  "500",
+                      "element":  "light",
+                      "element_ko":  "빛",
+                      "serial":  "00001",
+                      "asset_path":  "assets/unitImage/unitLibrary/003/500/00001",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/003/500/00001/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/003/500/00001/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00350000002",
+                      "rank_code":  "003",
+                      "rank":  "SR",
+                      "element_code":  "500",
+                      "element":  "light",
+                      "element_ko":  "빛",
+                      "serial":  "00002",
+                      "asset_path":  "assets/unitImage/unitLibrary/003/500/00002",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/003/500/00002/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/003/500/00002/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00350000003",
+                      "rank_code":  "003",
+                      "rank":  "SR",
+                      "element_code":  "500",
+                      "element":  "light",
+                      "element_ko":  "빛",
+                      "serial":  "00003",
+                      "asset_path":  "assets/unitImage/unitLibrary/003/500/00003",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/003/500/00003/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/003/500/00003/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00350000004",
+                      "rank_code":  "003",
+                      "rank":  "SR",
+                      "element_code":  "500",
+                      "element":  "light",
+                      "element_ko":  "빛",
+                      "serial":  "00004",
+                      "asset_path":  "assets/unitImage/unitLibrary/003/500/00004",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/003/500/00004/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/003/500/00004/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00350000005",
+                      "rank_code":  "003",
+                      "rank":  "SR",
+                      "element_code":  "500",
+                      "element":  "light",
+                      "element_ko":  "빛",
+                      "serial":  "00005",
+                      "asset_path":  "assets/unitImage/unitLibrary/003/500/00005",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/003/500/00005/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/003/500/00005/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00360000001",
+                      "rank_code":  "003",
+                      "rank":  "SR",
+                      "element_code":  "600",
+                      "element":  "dark",
+                      "element_ko":  "어둠",
+                      "serial":  "00001",
+                      "asset_path":  "assets/unitImage/unitLibrary/003/600/00001",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/003/600/00001/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/003/600/00001/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00360000002",
+                      "rank_code":  "003",
+                      "rank":  "SR",
+                      "element_code":  "600",
+                      "element":  "dark",
+                      "element_ko":  "어둠",
+                      "serial":  "00002",
+                      "asset_path":  "assets/unitImage/unitLibrary/003/600/00002",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/003/600/00002/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/003/600/00002/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00360000003",
+                      "rank_code":  "003",
+                      "rank":  "SR",
+                      "element_code":  "600",
+                      "element":  "dark",
+                      "element_ko":  "어둠",
+                      "serial":  "00003",
+                      "asset_path":  "assets/unitImage/unitLibrary/003/600/00003",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/003/600/00003/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/003/600/00003/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00360000004",
+                      "rank_code":  "003",
+                      "rank":  "SR",
+                      "element_code":  "600",
+                      "element":  "dark",
+                      "element_ko":  "어둠",
+                      "serial":  "00004",
+                      "asset_path":  "assets/unitImage/unitLibrary/003/600/00004",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/003/600/00004/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/003/600/00004/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00360000005",
+                      "rank_code":  "003",
+                      "rank":  "SR",
+                      "element_code":  "600",
+                      "element":  "dark",
+                      "element_ko":  "어둠",
+                      "serial":  "00005",
+                      "asset_path":  "assets/unitImage/unitLibrary/003/600/00005",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/003/600/00005/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/003/600/00005/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00410000001",
+                      "rank_code":  "004",
+                      "rank":  "SSR",
+                      "element_code":  "100",
+                      "element":  "fire",
+                      "element_ko":  "불",
+                      "serial":  "00001",
+                      "asset_path":  "assets/unitImage/unitLibrary/004/100/00001",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/004/100/00001/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/004/100/00001/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00410000002",
+                      "rank_code":  "004",
+                      "rank":  "SSR",
+                      "element_code":  "100",
+                      "element":  "fire",
+                      "element_ko":  "불",
+                      "serial":  "00002",
+                      "asset_path":  "assets/unitImage/unitLibrary/004/100/00002",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/004/100/00002/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/004/100/00002/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00410000003",
+                      "rank_code":  "004",
+                      "rank":  "SSR",
+                      "element_code":  "100",
+                      "element":  "fire",
+                      "element_ko":  "불",
+                      "serial":  "00003",
+                      "asset_path":  "assets/unitImage/unitLibrary/004/100/00003",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/004/100/00003/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/004/100/00003/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00410000004",
+                      "rank_code":  "004",
+                      "rank":  "SSR",
+                      "element_code":  "100",
+                      "element":  "fire",
+                      "element_ko":  "불",
+                      "serial":  "00004",
+                      "asset_path":  "assets/unitImage/unitLibrary/004/100/00004",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/004/100/00004/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/004/100/00004/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00410000005",
+                      "rank_code":  "004",
+                      "rank":  "SSR",
+                      "element_code":  "100",
+                      "element":  "fire",
+                      "element_ko":  "불",
+                      "serial":  "00005",
+                      "asset_path":  "assets/unitImage/unitLibrary/004/100/00005",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/004/100/00005/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/004/100/00005/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00420000001",
+                      "rank_code":  "004",
+                      "rank":  "SSR",
+                      "element_code":  "200",
+                      "element":  "ice",
+                      "element_ko":  "얼음",
+                      "serial":  "00001",
+                      "asset_path":  "assets/unitImage/unitLibrary/004/200/00001",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/004/200/00001/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/004/200/00001/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00420000002",
+                      "rank_code":  "004",
+                      "rank":  "SSR",
+                      "element_code":  "200",
+                      "element":  "ice",
+                      "element_ko":  "얼음",
+                      "serial":  "00002",
+                      "asset_path":  "assets/unitImage/unitLibrary/004/200/00002",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/004/200/00002/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/004/200/00002/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00420000003",
+                      "rank_code":  "004",
+                      "rank":  "SSR",
+                      "element_code":  "200",
+                      "element":  "ice",
+                      "element_ko":  "얼음",
+                      "serial":  "00003",
+                      "asset_path":  "assets/unitImage/unitLibrary/004/200/00003",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/004/200/00003/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/004/200/00003/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00420000004",
+                      "rank_code":  "004",
+                      "rank":  "SSR",
+                      "element_code":  "200",
+                      "element":  "ice",
+                      "element_ko":  "얼음",
+                      "serial":  "00004",
+                      "asset_path":  "assets/unitImage/unitLibrary/004/200/00004",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/004/200/00004/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/004/200/00004/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00420000005",
+                      "rank_code":  "004",
+                      "rank":  "SSR",
+                      "element_code":  "200",
+                      "element":  "ice",
+                      "element_ko":  "얼음",
+                      "serial":  "00005",
+                      "asset_path":  "assets/unitImage/unitLibrary/004/200/00005",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/004/200/00005/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/004/200/00005/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00430000001",
+                      "rank_code":  "004",
+                      "rank":  "SSR",
+                      "element_code":  "300",
+                      "element":  "wind",
+                      "element_ko":  "바람",
+                      "serial":  "00001",
+                      "asset_path":  "assets/unitImage/unitLibrary/004/300/00001",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/004/300/00001/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/004/300/00001/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00430000002",
+                      "rank_code":  "004",
+                      "rank":  "SSR",
+                      "element_code":  "300",
+                      "element":  "wind",
+                      "element_ko":  "바람",
+                      "serial":  "00002",
+                      "asset_path":  "assets/unitImage/unitLibrary/004/300/00002",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/004/300/00002/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/004/300/00002/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00430000003",
+                      "rank_code":  "004",
+                      "rank":  "SSR",
+                      "element_code":  "300",
+                      "element":  "wind",
+                      "element_ko":  "바람",
+                      "serial":  "00003",
+                      "asset_path":  "assets/unitImage/unitLibrary/004/300/00003",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/004/300/00003/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/004/300/00003/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00430000004",
+                      "rank_code":  "004",
+                      "rank":  "SSR",
+                      "element_code":  "300",
+                      "element":  "wind",
+                      "element_ko":  "바람",
+                      "serial":  "00004",
+                      "asset_path":  "assets/unitImage/unitLibrary/004/300/00004",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/004/300/00004/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/004/300/00004/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00430000005",
+                      "rank_code":  "004",
+                      "rank":  "SSR",
+                      "element_code":  "300",
+                      "element":  "wind",
+                      "element_ko":  "바람",
+                      "serial":  "00005",
+                      "asset_path":  "assets/unitImage/unitLibrary/004/300/00005",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/004/300/00005/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/004/300/00005/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00440000001",
+                      "rank_code":  "004",
+                      "rank":  "SSR",
+                      "element_code":  "400",
+                      "element":  "earth",
+                      "element_ko":  "땅",
+                      "serial":  "00001",
+                      "asset_path":  "assets/unitImage/unitLibrary/004/400/00001",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/004/400/00001/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/004/400/00001/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00440000002",
+                      "rank_code":  "004",
+                      "rank":  "SSR",
+                      "element_code":  "400",
+                      "element":  "earth",
+                      "element_ko":  "땅",
+                      "serial":  "00002",
+                      "asset_path":  "assets/unitImage/unitLibrary/004/400/00002",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/004/400/00002/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/004/400/00002/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00440000003",
+                      "rank_code":  "004",
+                      "rank":  "SSR",
+                      "element_code":  "400",
+                      "element":  "earth",
+                      "element_ko":  "땅",
+                      "serial":  "00003",
+                      "asset_path":  "assets/unitImage/unitLibrary/004/400/00003",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/004/400/00003/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/004/400/00003/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00440000004",
+                      "rank_code":  "004",
+                      "rank":  "SSR",
+                      "element_code":  "400",
+                      "element":  "earth",
+                      "element_ko":  "땅",
+                      "serial":  "00004",
+                      "asset_path":  "assets/unitImage/unitLibrary/004/400/00004",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/004/400/00004/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/004/400/00004/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00440000005",
+                      "rank_code":  "004",
+                      "rank":  "SSR",
+                      "element_code":  "400",
+                      "element":  "earth",
+                      "element_ko":  "땅",
+                      "serial":  "00005",
+                      "asset_path":  "assets/unitImage/unitLibrary/004/400/00005",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/004/400/00005/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/004/400/00005/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00450000001",
+                      "rank_code":  "004",
+                      "rank":  "SSR",
+                      "element_code":  "500",
+                      "element":  "light",
+                      "element_ko":  "빛",
+                      "serial":  "00001",
+                      "asset_path":  "assets/unitImage/unitLibrary/004/500/00001",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/004/500/00001/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/004/500/00001/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00450000002",
+                      "rank_code":  "004",
+                      "rank":  "SSR",
+                      "element_code":  "500",
+                      "element":  "light",
+                      "element_ko":  "빛",
+                      "serial":  "00002",
+                      "asset_path":  "assets/unitImage/unitLibrary/004/500/00002",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/004/500/00002/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/004/500/00002/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00450000003",
+                      "rank_code":  "004",
+                      "rank":  "SSR",
+                      "element_code":  "500",
+                      "element":  "light",
+                      "element_ko":  "빛",
+                      "serial":  "00003",
+                      "asset_path":  "assets/unitImage/unitLibrary/004/500/00003",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/004/500/00003/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/004/500/00003/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00450000004",
+                      "rank_code":  "004",
+                      "rank":  "SSR",
+                      "element_code":  "500",
+                      "element":  "light",
+                      "element_ko":  "빛",
+                      "serial":  "00004",
+                      "asset_path":  "assets/unitImage/unitLibrary/004/500/00004",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/004/500/00004/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/004/500/00004/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00450000005",
+                      "rank_code":  "004",
+                      "rank":  "SSR",
+                      "element_code":  "500",
+                      "element":  "light",
+                      "element_ko":  "빛",
+                      "serial":  "00005",
+                      "asset_path":  "assets/unitImage/unitLibrary/004/500/00005",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/004/500/00005/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/004/500/00005/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00460000001",
+                      "rank_code":  "004",
+                      "rank":  "SSR",
+                      "element_code":  "600",
+                      "element":  "dark",
+                      "element_ko":  "어둠",
+                      "serial":  "00001",
+                      "asset_path":  "assets/unitImage/unitLibrary/004/600/00001",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/004/600/00001/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/004/600/00001/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00460000002",
+                      "rank_code":  "004",
+                      "rank":  "SSR",
+                      "element_code":  "600",
+                      "element":  "dark",
+                      "element_ko":  "어둠",
+                      "serial":  "00002",
+                      "asset_path":  "assets/unitImage/unitLibrary/004/600/00002",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/004/600/00002/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/004/600/00002/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00460000003",
+                      "rank_code":  "004",
+                      "rank":  "SSR",
+                      "element_code":  "600",
+                      "element":  "dark",
+                      "element_ko":  "어둠",
+                      "serial":  "00003",
+                      "asset_path":  "assets/unitImage/unitLibrary/004/600/00003",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/004/600/00003/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/004/600/00003/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00460000004",
+                      "rank_code":  "004",
+                      "rank":  "SSR",
+                      "element_code":  "600",
+                      "element":  "dark",
+                      "element_ko":  "어둠",
+                      "serial":  "00004",
+                      "asset_path":  "assets/unitImage/unitLibrary/004/600/00004",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/004/600/00004/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/004/600/00004/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00460000005",
+                      "rank_code":  "004",
+                      "rank":  "SSR",
+                      "element_code":  "600",
+                      "element":  "dark",
+                      "element_ko":  "어둠",
+                      "serial":  "00005",
+                      "asset_path":  "assets/unitImage/unitLibrary/004/600/00005",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/004/600/00005/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/004/600/00005/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00510000001",
+                      "rank_code":  "005",
+                      "rank":  "UR",
+                      "element_code":  "100",
+                      "element":  "fire",
+                      "element_ko":  "불",
+                      "serial":  "00001",
+                      "asset_path":  "assets/unitImage/unitLibrary/005/100/00001",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/005/100/00001/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/005/100/00001/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00510000002",
+                      "rank_code":  "005",
+                      "rank":  "UR",
+                      "element_code":  "100",
+                      "element":  "fire",
+                      "element_ko":  "불",
+                      "serial":  "00002",
+                      "asset_path":  "assets/unitImage/unitLibrary/005/100/00002",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/005/100/00002/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/005/100/00002/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00510000003",
+                      "rank_code":  "005",
+                      "rank":  "UR",
+                      "element_code":  "100",
+                      "element":  "fire",
+                      "element_ko":  "불",
+                      "serial":  "00003",
+                      "asset_path":  "assets/unitImage/unitLibrary/005/100/00003",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/005/100/00003/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/005/100/00003/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00510000004",
+                      "rank_code":  "005",
+                      "rank":  "UR",
+                      "element_code":  "100",
+                      "element":  "fire",
+                      "element_ko":  "불",
+                      "serial":  "00004",
+                      "asset_path":  "assets/unitImage/unitLibrary/005/100/00004",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/005/100/00004/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/005/100/00004/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00510000005",
+                      "rank_code":  "005",
+                      "rank":  "UR",
+                      "element_code":  "100",
+                      "element":  "fire",
+                      "element_ko":  "불",
+                      "serial":  "00005",
+                      "asset_path":  "assets/unitImage/unitLibrary/005/100/00005",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/005/100/00005/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/005/100/00005/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00520000001",
+                      "rank_code":  "005",
+                      "rank":  "UR",
+                      "element_code":  "200",
+                      "element":  "ice",
+                      "element_ko":  "얼음",
+                      "serial":  "00001",
+                      "asset_path":  "assets/unitImage/unitLibrary/005/200/00001",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/005/200/00001/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/005/200/00001/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00520000002",
+                      "rank_code":  "005",
+                      "rank":  "UR",
+                      "element_code":  "200",
+                      "element":  "ice",
+                      "element_ko":  "얼음",
+                      "serial":  "00002",
+                      "asset_path":  "assets/unitImage/unitLibrary/005/200/00002",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/005/200/00002/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/005/200/00002/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00520000003",
+                      "rank_code":  "005",
+                      "rank":  "UR",
+                      "element_code":  "200",
+                      "element":  "ice",
+                      "element_ko":  "얼음",
+                      "serial":  "00003",
+                      "asset_path":  "assets/unitImage/unitLibrary/005/200/00003",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/005/200/00003/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/005/200/00003/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00520000004",
+                      "rank_code":  "005",
+                      "rank":  "UR",
+                      "element_code":  "200",
+                      "element":  "ice",
+                      "element_ko":  "얼음",
+                      "serial":  "00004",
+                      "asset_path":  "assets/unitImage/unitLibrary/005/200/00004",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/005/200/00004/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/005/200/00004/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00520000005",
+                      "rank_code":  "005",
+                      "rank":  "UR",
+                      "element_code":  "200",
+                      "element":  "ice",
+                      "element_ko":  "얼음",
+                      "serial":  "00005",
+                      "asset_path":  "assets/unitImage/unitLibrary/005/200/00005",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/005/200/00005/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/005/200/00005/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00530000001",
+                      "rank_code":  "005",
+                      "rank":  "UR",
+                      "element_code":  "300",
+                      "element":  "wind",
+                      "element_ko":  "바람",
+                      "serial":  "00001",
+                      "asset_path":  "assets/unitImage/unitLibrary/005/300/00001",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/005/300/00001/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/005/300/00001/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00530000002",
+                      "rank_code":  "005",
+                      "rank":  "UR",
+                      "element_code":  "300",
+                      "element":  "wind",
+                      "element_ko":  "바람",
+                      "serial":  "00002",
+                      "asset_path":  "assets/unitImage/unitLibrary/005/300/00002",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/005/300/00002/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/005/300/00002/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00530000003",
+                      "rank_code":  "005",
+                      "rank":  "UR",
+                      "element_code":  "300",
+                      "element":  "wind",
+                      "element_ko":  "바람",
+                      "serial":  "00003",
+                      "asset_path":  "assets/unitImage/unitLibrary/005/300/00003",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/005/300/00003/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/005/300/00003/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00530000004",
+                      "rank_code":  "005",
+                      "rank":  "UR",
+                      "element_code":  "300",
+                      "element":  "wind",
+                      "element_ko":  "바람",
+                      "serial":  "00004",
+                      "asset_path":  "assets/unitImage/unitLibrary/005/300/00004",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/005/300/00004/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/005/300/00004/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00530000005",
+                      "rank_code":  "005",
+                      "rank":  "UR",
+                      "element_code":  "300",
+                      "element":  "wind",
+                      "element_ko":  "바람",
+                      "serial":  "00005",
+                      "asset_path":  "assets/unitImage/unitLibrary/005/300/00005",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/005/300/00005/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/005/300/00005/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00540000001",
+                      "rank_code":  "005",
+                      "rank":  "UR",
+                      "element_code":  "400",
+                      "element":  "earth",
+                      "element_ko":  "땅",
+                      "serial":  "00001",
+                      "asset_path":  "assets/unitImage/unitLibrary/005/400/00001",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/005/400/00001/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/005/400/00001/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00540000002",
+                      "rank_code":  "005",
+                      "rank":  "UR",
+                      "element_code":  "400",
+                      "element":  "earth",
+                      "element_ko":  "땅",
+                      "serial":  "00002",
+                      "asset_path":  "assets/unitImage/unitLibrary/005/400/00002",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/005/400/00002/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/005/400/00002/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00540000003",
+                      "rank_code":  "005",
+                      "rank":  "UR",
+                      "element_code":  "400",
+                      "element":  "earth",
+                      "element_ko":  "땅",
+                      "serial":  "00003",
+                      "asset_path":  "assets/unitImage/unitLibrary/005/400/00003",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/005/400/00003/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/005/400/00003/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00540000004",
+                      "rank_code":  "005",
+                      "rank":  "UR",
+                      "element_code":  "400",
+                      "element":  "earth",
+                      "element_ko":  "땅",
+                      "serial":  "00004",
+                      "asset_path":  "assets/unitImage/unitLibrary/005/400/00004",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/005/400/00004/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/005/400/00004/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00540000005",
+                      "rank_code":  "005",
+                      "rank":  "UR",
+                      "element_code":  "400",
+                      "element":  "earth",
+                      "element_ko":  "땅",
+                      "serial":  "00005",
+                      "asset_path":  "assets/unitImage/unitLibrary/005/400/00005",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/005/400/00005/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/005/400/00005/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00550000001",
+                      "rank_code":  "005",
+                      "rank":  "UR",
+                      "element_code":  "500",
+                      "element":  "light",
+                      "element_ko":  "빛",
+                      "serial":  "00001",
+                      "asset_path":  "assets/unitImage/unitLibrary/005/500/00001",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/005/500/00001/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/005/500/00001/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00550000002",
+                      "rank_code":  "005",
+                      "rank":  "UR",
+                      "element_code":  "500",
+                      "element":  "light",
+                      "element_ko":  "빛",
+                      "serial":  "00002",
+                      "asset_path":  "assets/unitImage/unitLibrary/005/500/00002",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/005/500/00002/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/005/500/00002/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00550000003",
+                      "rank_code":  "005",
+                      "rank":  "UR",
+                      "element_code":  "500",
+                      "element":  "light",
+                      "element_ko":  "빛",
+                      "serial":  "00003",
+                      "asset_path":  "assets/unitImage/unitLibrary/005/500/00003",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/005/500/00003/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/005/500/00003/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00550000004",
+                      "rank_code":  "005",
+                      "rank":  "UR",
+                      "element_code":  "500",
+                      "element":  "light",
+                      "element_ko":  "빛",
+                      "serial":  "00004",
+                      "asset_path":  "assets/unitImage/unitLibrary/005/500/00004",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/005/500/00004/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/005/500/00004/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00550000005",
+                      "rank_code":  "005",
+                      "rank":  "UR",
+                      "element_code":  "500",
+                      "element":  "light",
+                      "element_ko":  "빛",
+                      "serial":  "00005",
+                      "asset_path":  "assets/unitImage/unitLibrary/005/500/00005",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/005/500/00005/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/005/500/00005/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00560000001",
+                      "rank_code":  "005",
+                      "rank":  "UR",
+                      "element_code":  "600",
+                      "element":  "dark",
+                      "element_ko":  "어둠",
+                      "serial":  "00001",
+                      "asset_path":  "assets/unitImage/unitLibrary/005/600/00001",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/005/600/00001/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/005/600/00001/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00560000002",
+                      "rank_code":  "005",
+                      "rank":  "UR",
+                      "element_code":  "600",
+                      "element":  "dark",
+                      "element_ko":  "어둠",
+                      "serial":  "00002",
+                      "asset_path":  "assets/unitImage/unitLibrary/005/600/00002",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/005/600/00002/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/005/600/00002/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00560000003",
+                      "rank_code":  "005",
+                      "rank":  "UR",
+                      "element_code":  "600",
+                      "element":  "dark",
+                      "element_ko":  "어둠",
+                      "serial":  "00003",
+                      "asset_path":  "assets/unitImage/unitLibrary/005/600/00003",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/005/600/00003/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/005/600/00003/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00560000004",
+                      "rank_code":  "005",
+                      "rank":  "UR",
+                      "element_code":  "600",
+                      "element":  "dark",
+                      "element_ko":  "어둠",
+                      "serial":  "00004",
+                      "asset_path":  "assets/unitImage/unitLibrary/005/600/00004",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/005/600/00004/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/005/600/00004/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00560000005",
+                      "rank_code":  "005",
+                      "rank":  "UR",
+                      "element_code":  "600",
+                      "element":  "dark",
+                      "element_ko":  "어둠",
+                      "serial":  "00005",
+                      "asset_path":  "assets/unitImage/unitLibrary/005/600/00005",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/005/600/00005/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/005/600/00005/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00610000001",
+                      "rank_code":  "006",
+                      "rank":  "LR",
+                      "element_code":  "100",
+                      "element":  "fire",
+                      "element_ko":  "불",
+                      "serial":  "00001",
+                      "asset_path":  "assets/unitImage/unitLibrary/006/100/00001",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/006/100/00001/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/006/100/00001/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00610000002",
+                      "rank_code":  "006",
+                      "rank":  "LR",
+                      "element_code":  "100",
+                      "element":  "fire",
+                      "element_ko":  "불",
+                      "serial":  "00002",
+                      "asset_path":  "assets/unitImage/unitLibrary/006/100/00002",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/006/100/00002/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/006/100/00002/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00610000003",
+                      "rank_code":  "006",
+                      "rank":  "LR",
+                      "element_code":  "100",
+                      "element":  "fire",
+                      "element_ko":  "불",
+                      "serial":  "00003",
+                      "asset_path":  "assets/unitImage/unitLibrary/006/100/00003",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/006/100/00003/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/006/100/00003/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00610000004",
+                      "rank_code":  "006",
+                      "rank":  "LR",
+                      "element_code":  "100",
+                      "element":  "fire",
+                      "element_ko":  "불",
+                      "serial":  "00004",
+                      "asset_path":  "assets/unitImage/unitLibrary/006/100/00004",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/006/100/00004/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/006/100/00004/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00610000005",
+                      "rank_code":  "006",
+                      "rank":  "LR",
+                      "element_code":  "100",
+                      "element":  "fire",
+                      "element_ko":  "불",
+                      "serial":  "00005",
+                      "asset_path":  "assets/unitImage/unitLibrary/006/100/00005",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/006/100/00005/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/006/100/00005/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00620000001",
+                      "rank_code":  "006",
+                      "rank":  "LR",
+                      "element_code":  "200",
+                      "element":  "ice",
+                      "element_ko":  "얼음",
+                      "serial":  "00001",
+                      "asset_path":  "assets/unitImage/unitLibrary/006/200/00001",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/006/200/00001/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/006/200/00001/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00620000002",
+                      "rank_code":  "006",
+                      "rank":  "LR",
+                      "element_code":  "200",
+                      "element":  "ice",
+                      "element_ko":  "얼음",
+                      "serial":  "00002",
+                      "asset_path":  "assets/unitImage/unitLibrary/006/200/00002",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/006/200/00002/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/006/200/00002/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00620000003",
+                      "rank_code":  "006",
+                      "rank":  "LR",
+                      "element_code":  "200",
+                      "element":  "ice",
+                      "element_ko":  "얼음",
+                      "serial":  "00003",
+                      "asset_path":  "assets/unitImage/unitLibrary/006/200/00003",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/006/200/00003/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/006/200/00003/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00620000004",
+                      "rank_code":  "006",
+                      "rank":  "LR",
+                      "element_code":  "200",
+                      "element":  "ice",
+                      "element_ko":  "얼음",
+                      "serial":  "00004",
+                      "asset_path":  "assets/unitImage/unitLibrary/006/200/00004",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/006/200/00004/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/006/200/00004/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00620000005",
+                      "rank_code":  "006",
+                      "rank":  "LR",
+                      "element_code":  "200",
+                      "element":  "ice",
+                      "element_ko":  "얼음",
+                      "serial":  "00005",
+                      "asset_path":  "assets/unitImage/unitLibrary/006/200/00005",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/006/200/00005/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/006/200/00005/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00630000001",
+                      "rank_code":  "006",
+                      "rank":  "LR",
+                      "element_code":  "300",
+                      "element":  "wind",
+                      "element_ko":  "바람",
+                      "serial":  "00001",
+                      "asset_path":  "assets/unitImage/unitLibrary/006/300/00001",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/006/300/00001/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/006/300/00001/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00630000002",
+                      "rank_code":  "006",
+                      "rank":  "LR",
+                      "element_code":  "300",
+                      "element":  "wind",
+                      "element_ko":  "바람",
+                      "serial":  "00002",
+                      "asset_path":  "assets/unitImage/unitLibrary/006/300/00002",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/006/300/00002/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/006/300/00002/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00630000003",
+                      "rank_code":  "006",
+                      "rank":  "LR",
+                      "element_code":  "300",
+                      "element":  "wind",
+                      "element_ko":  "바람",
+                      "serial":  "00003",
+                      "asset_path":  "assets/unitImage/unitLibrary/006/300/00003",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/006/300/00003/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/006/300/00003/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00630000004",
+                      "rank_code":  "006",
+                      "rank":  "LR",
+                      "element_code":  "300",
+                      "element":  "wind",
+                      "element_ko":  "바람",
+                      "serial":  "00004",
+                      "asset_path":  "assets/unitImage/unitLibrary/006/300/00004",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/006/300/00004/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/006/300/00004/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00630000005",
+                      "rank_code":  "006",
+                      "rank":  "LR",
+                      "element_code":  "300",
+                      "element":  "wind",
+                      "element_ko":  "바람",
+                      "serial":  "00005",
+                      "asset_path":  "assets/unitImage/unitLibrary/006/300/00005",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/006/300/00005/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/006/300/00005/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00640000001",
+                      "rank_code":  "006",
+                      "rank":  "LR",
+                      "element_code":  "400",
+                      "element":  "earth",
+                      "element_ko":  "땅",
+                      "serial":  "00001",
+                      "asset_path":  "assets/unitImage/unitLibrary/006/400/00001",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/006/400/00001/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/006/400/00001/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00640000002",
+                      "rank_code":  "006",
+                      "rank":  "LR",
+                      "element_code":  "400",
+                      "element":  "earth",
+                      "element_ko":  "땅",
+                      "serial":  "00002",
+                      "asset_path":  "assets/unitImage/unitLibrary/006/400/00002",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/006/400/00002/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/006/400/00002/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00640000003",
+                      "rank_code":  "006",
+                      "rank":  "LR",
+                      "element_code":  "400",
+                      "element":  "earth",
+                      "element_ko":  "땅",
+                      "serial":  "00003",
+                      "asset_path":  "assets/unitImage/unitLibrary/006/400/00003",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/006/400/00003/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/006/400/00003/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00640000004",
+                      "rank_code":  "006",
+                      "rank":  "LR",
+                      "element_code":  "400",
+                      "element":  "earth",
+                      "element_ko":  "땅",
+                      "serial":  "00004",
+                      "asset_path":  "assets/unitImage/unitLibrary/006/400/00004",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/006/400/00004/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/006/400/00004/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00640000005",
+                      "rank_code":  "006",
+                      "rank":  "LR",
+                      "element_code":  "400",
+                      "element":  "earth",
+                      "element_ko":  "땅",
+                      "serial":  "00005",
+                      "asset_path":  "assets/unitImage/unitLibrary/006/400/00005",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/006/400/00005/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/006/400/00005/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00650000001",
+                      "rank_code":  "006",
+                      "rank":  "LR",
+                      "element_code":  "500",
+                      "element":  "light",
+                      "element_ko":  "빛",
+                      "serial":  "00001",
+                      "asset_path":  "assets/unitImage/unitLibrary/006/500/00001",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/006/500/00001/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/006/500/00001/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00650000002",
+                      "rank_code":  "006",
+                      "rank":  "LR",
+                      "element_code":  "500",
+                      "element":  "light",
+                      "element_ko":  "빛",
+                      "serial":  "00002",
+                      "asset_path":  "assets/unitImage/unitLibrary/006/500/00002",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/006/500/00002/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/006/500/00002/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00650000003",
+                      "rank_code":  "006",
+                      "rank":  "LR",
+                      "element_code":  "500",
+                      "element":  "light",
+                      "element_ko":  "빛",
+                      "serial":  "00003",
+                      "asset_path":  "assets/unitImage/unitLibrary/006/500/00003",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/006/500/00003/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/006/500/00003/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00650000004",
+                      "rank_code":  "006",
+                      "rank":  "LR",
+                      "element_code":  "500",
+                      "element":  "light",
+                      "element_ko":  "빛",
+                      "serial":  "00004",
+                      "asset_path":  "assets/unitImage/unitLibrary/006/500/00004",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/006/500/00004/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/006/500/00004/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00650000005",
+                      "rank_code":  "006",
+                      "rank":  "LR",
+                      "element_code":  "500",
+                      "element":  "light",
+                      "element_ko":  "빛",
+                      "serial":  "00005",
+                      "asset_path":  "assets/unitImage/unitLibrary/006/500/00005",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/006/500/00005/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/006/500/00005/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00660000001",
+                      "rank_code":  "006",
+                      "rank":  "LR",
+                      "element_code":  "600",
+                      "element":  "dark",
+                      "element_ko":  "어둠",
+                      "serial":  "00001",
+                      "asset_path":  "assets/unitImage/unitLibrary/006/600/00001",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/006/600/00001/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/006/600/00001/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00660000002",
+                      "rank_code":  "006",
+                      "rank":  "LR",
+                      "element_code":  "600",
+                      "element":  "dark",
+                      "element_ko":  "어둠",
+                      "serial":  "00002",
+                      "asset_path":  "assets/unitImage/unitLibrary/006/600/00002",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/006/600/00002/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/006/600/00002/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00660000003",
+                      "rank_code":  "006",
+                      "rank":  "LR",
+                      "element_code":  "600",
+                      "element":  "dark",
+                      "element_ko":  "어둠",
+                      "serial":  "00003",
+                      "asset_path":  "assets/unitImage/unitLibrary/006/600/00003",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/006/600/00003/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/006/600/00003/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00660000004",
+                      "rank_code":  "006",
+                      "rank":  "LR",
+                      "element_code":  "600",
+                      "element":  "dark",
+                      "element_ko":  "어둠",
+                      "serial":  "00004",
+                      "asset_path":  "assets/unitImage/unitLibrary/006/600/00004",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/006/600/00004/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/006/600/00004/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  },
+                  {
+                      "unit_id":  "00660000005",
+                      "rank_code":  "006",
+                      "rank":  "LR",
+                      "element_code":  "600",
+                      "element":  "dark",
+                      "element_ko":  "어둠",
+                      "serial":  "00005",
+                      "asset_path":  "assets/unitImage/unitLibrary/006/600/00005",
+                      "idle":  {
+                                   "folder":  "assets/unitImage/unitLibrary/006/600/00005/idle",
+                                   "frame_naming":  "tile000.png, tile001.png ..."
+                               },
+                      "attack":  {
+                                     "folder":  "assets/unitImage/unitLibrary/006/600/00005/attack",
+                                     "frame_naming":  "tile000.png, tile001.png ..."
+                                 }
+                  }
+              ]
+}

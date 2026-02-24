@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "updated_at": "",
+  "slots_per_element": 12,
+  "elements": {
+    "fire": [],
+    "ice": [],
+    "wind": [],
+    "earth": [],
+    "light": [],
+    "dark": []
+  },
+  "notes": "unit_id 배열로 저장. 예: 00110000001"
+}

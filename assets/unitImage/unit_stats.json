@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "defaults": {
+    "attackPower": 3,
+    "attackSpeed": 1.1,
+    "upgradeWeight": 1.05,
+    "critDamageMultiplier": 1.5,
+    "critChance": 0.05,
+    "range": 120,
+    "skills": []
+  },
+  "rankDefaults": {
+    "N": {
+      "attackPower": 3,
+      "attackSpeed": 1.1,
+      "upgradeWeight": 1.05,
+      "critDamageMultiplier": 1.5,
+      "critChance": 0.05,
+      "range": 120,
+      "skills": []
+    },
+    "R": {
+      "attackPower": 4,
+      "attackSpeed": 1.2,
+      "upgradeWeight": 1.1,
+      "critDamageMultiplier": 1.55,
+      "critChance": 0.07,
+      "range": 130,
+      "skills": []
+    },
+    "SR": {
+      "attackPower": 6,
+      "attackSpeed": 1.35,
+      "upgradeWeight": 1.2,
+      "critDamageMultiplier": 1.65,
+      "critChance": 0.1,
+      "range": 150,
+      "skills": []
+    },
+    "SSR": {
+      "attackPower": 10,
+      "attackSpeed": 1.55,
+      "upgradeWeight": 1.3,
+      "critDamageMultiplier": 1.8,
+      "critChance": 0.14,
+      "range": 170,
+      "skills": []
+    },
+    "UR": {
+      "attackPower": 13,
+      "attackSpeed": 1.65,
+      "upgradeWeight": 1.35,
+      "critDamageMultiplier": 2.0,
+      "critChance": 0.18,
+      "range": 180,
+      "skills": []
+    },
+    "LR": {
+      "attackPower": 20,
+      "attackSpeed": 1.9,
+      "upgradeWeight": 1.5,
+      "critDamageMultiplier": 2.2,
+      "critChance": 0.22,
+      "range": 210,
+      "skills": []
+    }
+  },
+  "units": {
+  },
+  "skills": {
+  }
+}

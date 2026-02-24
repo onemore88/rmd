@@ -1,0 +1,336 @@
+﻿/* Layout override: top bar full-width, right action stack fills ~90% height inside safe boundary */
+#hud-topbar {
+  top: var(--safe-top);
+  left: var(--safe-left);
+  width: var(--safe-width);
+  padding: 0 !important;
+}
+
+#top-hud-strip {
+  display: flex;
+  flex-wrap: wrap;
+  overflow: hidden;
+  width: 100%;
+  min-height: clamp(42px, calc(var(--safe-height) * 0.07), 80px);
+  border-radius: 0;
+  padding: 6px 10px;
+  gap: 10px;
+  justify-content: center;
+}
+
+/* #hud-leftbar top is set in hud.css based on --safe-height */
+
+.top-hud-time-wrap {
+  flex: 0 0 auto;
+  min-width: auto;
+  text-align: left;
+}
+
+.hud-goldbar-under {
+  margin-left: 0;
+}
+
+#hud-bottombar {
+  --top-hud-height: clamp(42px, calc(var(--safe-height) * 0.07), 80px);
+  --action-stack-height: calc(var(--safe-height) - var(--top-hud-height) - 16px);
+  --action-stack-pad: clamp(6px, calc(var(--safe-height) * 0.008), 12px);
+  --action-gap: clamp(6px, calc(var(--safe-height) * 0.01), 14px);
+  --action-btn-size-raw: calc(
+    (var(--action-stack-height) - (var(--action-stack-pad) * 2) - (var(--action-gap) * 5)) / 6
+  );
+  top: calc(var(--safe-top) + var(--top-hud-height) + 8px);
+  right: calc(var(--safe-right) + 8px);
+  left: auto;
+  bottom: calc(var(--safe-bottom) + 8px);
+  width: auto;
+  padding: 0 !important;
+}
+
+#hud-bottombar .controls-anchor.action-stack {
+  height: 100%;
+  max-height: 100%;
+  padding: var(--action-stack-pad);
+  gap: var(--action-gap);
+  align-content: center;
+  justify-items: center;
+  overflow: hidden;
+}
+
+#hud-bottombar #btn-ready,
+#hud-bottombar #btn-draw,
+#hud-bottombar #btn-upgrade,
+#hud-bottombar #btn-sell,
+#hud-bottombar #btn-shop,
+#hud-bottombar #btn-settings {
+  --action-btn-size: clamp(44px, var(--action-btn-size-raw), 172px);
+  width: var(--action-btn-size);
+  height: var(--action-btn-size);
+  min-height: var(--action-btn-size);
+}
+
+#hud-bottombar .action-btn-icon {
+  width: calc(var(--action-btn-size) * 0.76);
+  height: calc(var(--action-btn-size) * 0.76);
+}
+
+@media (max-width: 780px) {
+  #hud-topbar {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .hud-badge {
+    font-size: 0.72rem;
+  }
+
+  #top-hud-strip {
+    display: flex;
+    grid-template-columns: none;
+    justify-content: center;
+    gap: 4px;
+  }
+
+  .top-hud-gold {
+    font-size: calc(0.95rem * var(--ui-scale));
+  }
+
+  #hud-gold-icon {
+    width: calc(24px * var(--ui-scale));
+    height: calc(24px * var(--ui-scale));
+  }
+
+  .top-hud-time-wrap {
+    min-width: auto;
+  }
+
+  .top-hud-clock-frame {
+    min-width: auto;
+    border-width: 14px;
+    padding: 6px 12px 5px 12px;
+  }
+
+  .hud-stage-main {
+    font-size: calc(0.95rem * var(--ui-scale));
+  }
+
+  #hud-enemy-icon {
+    width: calc(20px * var(--ui-scale));
+    height: calc(20px * var(--ui-scale));
+  }
+
+  #hud-enemies {
+    font-size: calc(1.12rem * var(--ui-scale));
+  }
+
+  .unit-grid {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+
+  .unit-main-row {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .unit-chip-wide {
+    grid-column: 1;
+  }
+
+  .controls-row {
+    grid-template-columns: 0.95fr 1.7fr 0.95fr;
+    gap: 8px;
+  }
+
+  .controls-row-2 {
+    grid-template-columns: 1.55fr 1fr;
+  }
+
+  .control-summon {
+    min-height: 80px;
+    font-size: calc(1.12rem * var(--ui-scale));
+  }
+
+  #btn-draw,
+  #btn-sell,
+  #btn-upgrade,
+  #btn-shop,
+  #btn-ready,
+  #btn-settings {
+    border-width: 1px !important;
+  }
+
+  .bottom-controls-wrap {
+    width: calc(var(--safe-width) - 8px);
+    padding: 8px !important;
+    border-radius: 14px;
+  }
+
+  .controls-middle {
+    width: 100%;
+    min-height: 78px;
+    gap: 6px;
+  }
+
+  .controls-lower {
+    width: 100%;
+    min-height: 66px;
+    gap: 6px;
+  }
+
+  #btn-draw {
+    min-height: 86px;
+    -webkit-text-stroke: 0.65px rgba(0, 0, 0, 0.92);
+    font-size: calc(1.28rem * var(--ui-scale));
+    justify-self: stretch;
+  }
+
+  #btn-sell {
+    min-height: 78px;
+  }
+
+  #btn-ready {
+    min-height: 78px;
+  }
+
+  #btn-upgrade,
+  #btn-shop,
+  #btn-settings {
+    min-height: 72px;
+  }
+
+  #hud-bottombar {
+    --top-hud-height: clamp(42px, calc(var(--safe-height) * 0.07), 80px);
+    --action-stack-height: calc(var(--safe-height) - var(--top-hud-height) - 12px);
+    --action-stack-pad: 6px;
+    --action-gap: 6px;
+  }
+
+  #hud-bottombar .controls-anchor.action-stack {
+    gap: var(--action-gap);
+  }
+
+  #hud-bottombar #btn-ready,
+  #hud-bottombar #btn-draw,
+  #hud-bottombar #btn-upgrade,
+  #hud-bottombar #btn-sell,
+  #hud-bottombar #btn-shop,
+  #hud-bottombar #btn-settings {
+    --action-btn-size: clamp(44px, var(--action-btn-size-raw), 128px);
+    width: var(--action-btn-size);
+    height: var(--action-btn-size);
+    min-height: var(--action-btn-size);
+  }
+
+  #hud-bottombar .action-btn-icon {
+    width: calc(var(--action-btn-size) * 0.7);
+    height: calc(var(--action-btn-size) * 0.7);
+  }
+
+  .settings-popup {
+    bottom: calc(76px + 12px);
+    width: min(210px, calc(var(--safe-width) * 0.48));
+  }
+
+  .deck-panel {
+    width: calc(var(--safe-width) - 12px);
+    height: calc(var(--safe-height) - 12px);
+    padding: 8px;
+  }
+
+  .deck-elements {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .deck-filter-panel {
+    top: 114px;
+    right: 8px;
+    width: calc(var(--safe-width) - 28px);
+    max-height: calc(var(--safe-height) - 198px);
+  }
+
+  .deck-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .control-side {
+    min-height: 76px;
+    font-size: calc(0.95rem * var(--ui-scale));
+  }
+
+  .control-wide,
+  .control-ready {
+    min-height: 56px;
+    font-size: calc(0.95rem * var(--ui-scale));
+  }
+
+  .popup-panel {
+    width: calc(var(--safe-width) - 16px);
+    top: 50%;
+  }
+
+  .enhance-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .enhance-card {
+    min-height: 124px;
+    padding: 7px 6px 8px;
+  }
+
+  .enhance-card img {
+    width: 34px;
+    height: 34px;
+  }
+
+  #hud-leftbar {
+    width: min(calc(180px * var(--ui-scale)), calc(var(--safe-width) * 0.3));
+    gap: calc(6px * var(--ui-scale));
+    padding: calc(5px * var(--ui-scale));
+  }
+
+  #hud-bottombar {
+    right: calc(var(--safe-right) + 6px);
+    top: calc(var(--safe-top) + var(--top-hud-height) + 6px);
+    width: auto;
+    bottom: calc(var(--safe-bottom) + 6px);
+    padding: 0 !important;
+  }
+
+  .hud-unit-panel {
+    width: 100%;
+    max-height: none;
+  }
+
+  .hero-row {
+    min-height: 46px;
+    padding: 6px;
+  }
+
+  .hero-icon {
+    width: 26px;
+    height: 26px;
+    font-size: 12px;
+  }
+
+  .hero-name {
+    font-size: calc(0.8rem * var(--ui-scale));
+  }
+
+  .right-info-card {
+    padding: 7px;
+  }
+
+  .right-stat {
+    font-size: calc(0.68rem * var(--ui-scale));
+  }
+}
+
+@media (max-width: 430px) {
+  .deck-element-btn {
+    width: clamp(32px, 8.2vw, 42px);
+    height: clamp(32px, 8.2vw, 42px);
+    padding: 3px;
+  }
+}
+

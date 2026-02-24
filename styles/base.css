@@ -1,0 +1,182 @@
+:root {
+  --hud-fg: #f6fbff;
+  --hud-shadow: 0 10px 30px rgba(18, 36, 64, 0.3);  --ui-btn-yellow: url("../assets/UI/GUI Pro-FantsyRPG/Button/Button_Rectangle_05_Deco_Single_Yellow.png");
+  --ui-btn-blue: url("../assets/UI/GUI Pro-FantsyRPG/Button/Button_Rectangle_01_Convex_Blue.Png");
+  --ui-btn-green: url("../assets/UI/GUI Pro-FantsyRPG/Button/Button_Rectangle_01_Convex_Green.Png");
+  --ui-btn-dark: url("../assets/UI/GUI Pro-FantsyRPG/Button/Button_Rectangle_01_Convex_Darkgray.Png");
+  --ui-panel-border: url("../assets/UI/GUI Pro-FantsyRPG/Popup/Popup_01_Border.png");
+  --ui-panel-texture: url("../assets/UI/GUI Pro-FantsyRPG/Popup/Popup_Middle_Bg.png");
+  --ui-icon-close: url("../assets/UI/GUI Pro-FantsyRPG/IconMisc/Icon_Close.png");
+  --ui-icon-minus: url("../assets/UI/GUI Pro-FantsyRPG/Icon_PictoIcons/64/function_icon_minus.png");
+  --ui-clock-frame: url("../assets/UI/GUI Pro-FantsyRPG/Label-Title/Label_Flag_01_Single_Purple.png");
+  --ui-gold-frame: url("../assets/UI/GUI Pro-FantsyRPG/Label-Title/Label_Flag_01_Single_Blue.png");
+}
+
+@font-face {
+  font-family: "KeriskeduLine";
+  src: url("../assets/font/KERISKEDU_Line.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #000;
+  color: var(--hud-fg);
+  touch-action: none;
+}
+
+#app-root {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  --device-inset-left: env(safe-area-inset-left, 0px);
+  --device-inset-right: env(safe-area-inset-right, 0px);
+  --device-inset-top: env(safe-area-inset-top, 0px);
+  --device-inset-bottom: env(safe-area-inset-bottom, 0px);
+  --ui-scale: 1;
+  --ui-final-scale: 1;
+  --safe-left: 0px;
+  --safe-top: 0px;
+  --safe-width: 100vw;
+  --safe-height: 100vh;
+  --safe-right: 0px;
+  --safe-bottom: 0px;
+}
+
+#game-container {
+  position: absolute;
+  inset: 0;
+}
+
+#game-container canvas {
+  display: block;
+  margin: 0 auto;
+}
+
+#safe-boundary {
+  position: absolute;
+  left: var(--safe-left);
+  top: var(--safe-top);
+  width: var(--safe-width);
+  height: var(--safe-height);
+  border: 3px solid rgba(87, 231, 255, 0.95);
+  box-shadow:
+    inset 0 0 0 1px rgba(2, 24, 36, 0.92),
+    0 0 0 1px rgba(87, 231, 255, 0.35);
+  z-index: 59;
+  pointer-events: none;
+}
+
+#hud-topbar,
+#hud-bottombar,
+#hud-leftbar,
+.hud-unit-panel,
+.popup-backdrop,
+.popup-panel,
+.deck-popup {
+  max-width: var(--safe-width);
+  max-height: var(--safe-height);
+}
+
+.popup-panel .hud-card {
+  max-height: calc(var(--safe-height) - 24px);
+  overflow: auto;
+}
+
+#hud-topbar {
+  transform: none;
+}
+
+#hud-bottombar {
+  transform: none;
+}
+
+#hud-leftbar {
+  transform: none;
+}
+
+.hud-unit-panel {
+  transform: none;
+}
+
+.boot-loading {
+  position: absolute;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(36, 70, 120, 0.45), transparent 48%),
+    radial-gradient(circle at 80% 80%, rgba(120, 46, 88, 0.4), transparent 44%),
+    #05070b;
+  pointer-events: auto;
+  opacity: 1;
+  transition: opacity 220ms ease;
+}
+
+.boot-loading.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.boot-panel {
+  width: min(420px, calc(100vw - 26px));
+  border-radius: 16px;
+  border: 1px solid rgba(196, 217, 255, 0.35);
+  background: linear-gradient(180deg, rgba(15, 24, 40, 0.88), rgba(10, 16, 28, 0.9));
+  box-shadow: 0 18px 32px rgba(0, 0, 0, 0.5);
+  padding: 18px 16px;
+}
+
+.boot-title {
+  font-family: "Black Han Sans", "Black Ops One", system-ui, sans-serif;
+  font-size: clamp(1.35rem, 4.8vw, 1.9rem);
+  letter-spacing: 0.05em;
+  color: #eaf2ff;
+  text-align: center;
+  text-shadow:
+    -1px -1px 0 #000,
+    1px -1px 0 #000,
+    -1px 1px 0 #000,
+    1px 1px 0 #000;
+}
+
+.boot-status {
+  margin-top: 8px;
+  text-align: center;
+  font-size: 0.96rem;
+  color: #bcd1f9;
+}
+
+.boot-progress {
+  margin-top: 12px;
+  height: 12px;
+  border-radius: 999px;
+  background: rgba(124, 149, 194, 0.18);
+  border: 1px solid rgba(190, 212, 255, 0.35);
+  overflow: hidden;
+}
+
+.boot-progress-fill {
+  width: 0%;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #5ac8ff, #8dffcc, #ffd47d);
+  box-shadow: 0 0 14px rgba(90, 200, 255, 0.4);
+  transition: width 150ms ease;
+}
+
+
+

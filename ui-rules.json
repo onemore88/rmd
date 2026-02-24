@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "rules": {
+    "element_enhance": {
+      "resource": "mana_stone",
+      "success_rule": "레벨 10까지 성공 100%, 이후 레벨당 5% 감소",
+      "fail_rule": "15레벨 이상 실패 시 레벨 -1",
+      "break_rule": "20레벨 이상 실패 시 추가 파괴 판정, 파괴 시 레벨 0",
+      "ui_text": [
+        "성공 XX%",
+        "깨짐 XX%"
+      ]
+    },
+    "rank_text_style": {
+      "UR": {
+        "must_use": "canvas_neon_text_shadow",
+        "targets": [
+          "deck_view_rank_badge",
+          "unit_info_selected_rank_text"
+        ],
+        "selection_ring": "neon_pulse_magenta",
+        "canvas_hint": {
+          "shadowColor": "#ff00ff",
+          "shadowBlur": 30,
+          "fillStyle": "#ff44ff"
+        },
+        "note": "UR 텍스트는 캔버스 shadowBlur/shadowColor 기반 네온 효과를 사용한다."
+      },
+      "LR": {
+        "must_use": "canvas_rainbow_gradient_mask",
+        "targets": [
+          "deck_view_rank_badge",
+          "unit_info_selected_rank_text"
+        ],
+        "css_classes": [
+          "deck-rank-badge-lrfx",
+          "hud-rank-lrfx"
+        ],
+        "note": "LR 텍스트 색상은 단색/일반 그라디언트 대신 캔버스 기반 무지개 그라디언트 마스킹을 사용해야 한다."
+      }
+    }
+  }
+}
